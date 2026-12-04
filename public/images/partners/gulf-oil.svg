@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80">
+  <circle cx="120" cy="40" r="32" fill="#FF671F"/>
+  <path d="M90,34 A32,32 0 0,1 150,34 L150,46 A32,32 0 0,1 90,46 Z" fill="#0033A0"/>
+  <text x="120" y="48" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#FFFFFF">Gulf</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80">
+  <rect x="28" y="16" width="184" height="48" rx="6" fill="#00529B"/>
+  <text x="120" y="51" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="34" letter-spacing="2" fill="#FFFFFF">CEAT</text>
+  <rect x="28" y="60" width="184" height="4" fill="#F37021"/>
+</svg>

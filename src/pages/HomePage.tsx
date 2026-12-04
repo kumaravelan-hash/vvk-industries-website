@@ -294,37 +294,32 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal: _o
             </h2>
           </div>
 
-          {/* 3 Partner cards: MRF, Apollo, Chevron Oronite */}
+          {/* Partner cards: MRF, CEAT, Apollo Tyres, Oronite, JK Tyres, Gulf Oil, Enzolt Energy, Valvoline, Prasol Chemicals, Excel Industries */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            
-            {/* Card 1: MRF Logo Card */}
-            <div className="bg-white dark:bg-[#121a30] rounded-2xl border border-gray-200/80 dark:border-white/10 p-6 sm:p-8 flex flex-col items-center justify-center min-h-[140px] shadow-sm hover:shadow-md transition duration-200 group">
-              <div className="text-3xl sm:text-4xl font-black text-red-600 tracking-tighter uppercase font-sans">
-                MRF
+            {[
+              { name: 'MRF', logo: '/images/mrf-madras-rubber-factory-logo.png' },
+              { name: 'CEAT', logo: '/images/partners/ceat.svg' },
+              { name: 'Apollo Tyres', logo: '/images/apollo-logo-enhanced.png' },
+              { name: 'Chevron Oronite', logo: '/images/chevron-oronite-logo-enhanced.png' },
+              { name: 'JK Tyres', logo: '/images/jk-tyre-logo-enhanced.png' },
+              { name: 'Gulf Oil', logo: '/images/gulf-logo-enhanced.png' },
+              { name: 'Enzolt Energy', logo: '/images/enzolt-energy-logo-enhanced.png' },
+              { name: 'Valvoline', logo: '/images/valvoline-logo-enhanced.png' },
+              { name: 'Prasol Chemicals', logo: '/images/prasol-logo-enhanced.png' },
+              { name: 'Excel Industries', logo: '/images/excel-logo-enhanced.png' },
+            ].map((partner) => (
+              <div
+                key={partner.name}
+                className="bg-white dark:bg-[#121a30] rounded-2xl border border-gray-200/80 dark:border-white/10 p-6 sm:p-8 flex items-center justify-center min-h-[140px] shadow-sm hover:shadow-md transition duration-200 group"
+              >
+                <img
+                  src={partner.logo}
+                  alt={partner.name}
+                  className="max-h-16 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
+                  loading="lazy"
+                />
               </div>
-            </div>
-
-            {/* Card 2: Apollo Tyres Logo Card */}
-            <div className="bg-white dark:bg-[#121a30] rounded-2xl border border-gray-200/80 dark:border-white/10 p-6 sm:p-8 flex flex-col items-center justify-center min-h-[140px] shadow-sm hover:shadow-md transition duration-200 group">
-              <div className="text-2xl sm:text-3xl font-black text-[#582c82] dark:text-[#a874e0] tracking-tight lowercase font-sans">
-                apollo
-              </div>
-              <span className="text-[9px] font-mono font-extrabold tracking-widest text-[#582c82] dark:text-[#a874e0] uppercase -mt-0.5">
-                TYRES
-              </span>
-            </div>
-
-            {/* Card 3: Chevron Oronite Logo Card */}
-            <div className="bg-white dark:bg-[#121a30] rounded-2xl border border-gray-200/80 dark:border-white/10 p-6 sm:p-8 flex flex-col items-center justify-center min-h-[140px] shadow-sm hover:shadow-md transition duration-200 group">
-              <div className="w-8 h-8 flex flex-col items-center justify-center mb-1">
-                <div className="w-7 h-3 bg-red-600 transform skew-y-3"></div>
-                <div className="w-7 h-3 bg-blue-700 transform -skew-y-3 mt-0.5"></div>
-              </div>
-              <div className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white tracking-tight">
-                Oronite
-              </div>
-            </div>
-
+            ))}
           </div>
         </div>
       </section>

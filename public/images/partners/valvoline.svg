@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80">
+  <polygon points="44,24 58,56 72,24 64,24 58,40 52,24" fill="#E31E24"/>
+  <polygon points="58,24 64,24 58,40" fill="#004B87"/>
+  <text x="140" y="50" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-style="italic" font-weight="900" font-size="28" fill="#004B87">Valvoline</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80">
+  <polygon points="104,12 136,12 136,24 120,30 104,24" fill="#0054A6"/>
+  <polygon points="104,26 120,32 136,26 136,38 120,44 104,38" fill="#E31E24"/>
+  <text x="120" y="66" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#1F2937">Oronite</text>
+</svg>
