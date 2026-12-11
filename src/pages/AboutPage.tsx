@@ -62,7 +62,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
           - Text: "ABOUT US"
           - Subtext: "Engineering Excellence That Drives Industrial Progress"
          ========================================================================= */}
-      <section className="relative min-h-[420px] lg:min-h-[480px] flex items-center justify-center overflow-hidden px-4 text-center">
+      <section className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden px-4 text-center">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/about-building.jpg"
@@ -339,7 +339,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
             
             <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
               <div className="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white font-mono">
-                15+
+                40+
               </div>
               <div className="text-xs sm:text-sm font-medium text-gray-600 dark:text-gray-400">
                 Years of Industry Experience

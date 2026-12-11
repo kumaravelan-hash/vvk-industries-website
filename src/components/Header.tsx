@@ -17,7 +17,6 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
     { id: 'home', label: 'Home' },
     { id: 'about', label: 'About' },
     { id: 'service', label: 'Service' },
-    { id: 'projects', label: 'Projects' },
     { id: 'products', label: 'Our Products' },
     { id: 'album', label: 'Our Albums' },
   ];
@@ -32,8 +31,8 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
     <header
       className={`sticky top-0 z-50 transition-colors duration-200 backdrop-blur-md ${
         isDark
-          ? 'bg-[#080d1a]/90 text-white border-b border-white/10'
-          : 'bg-white/95 text-gray-900 border-b border-gray-200 shadow-xs'
+          ? 'bg-[#0b0f19]/95 text-white border-b border-white/10'
+          : 'bg-[#111318]/95 text-white border-b border-white/10 shadow-sm'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -42,7 +41,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
           {/* Left: VVK Industries Metallic Logo */}
           <div 
             onClick={() => handleNavClick('home')}
-            className="cursor-pointer flex items-center space-x-3 group py-1"
+            className="cursor-pointer flex items-center space-x-3 group py-1 shrink-0"
           >
             <img
               src={COMPANY_INFO.logoUrl}
@@ -50,23 +49,16 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
               className="h-10 sm:h-11 w-auto object-contain drop-shadow-[0_4px_10px_rgba(37,99,235,0.25)] group-hover:scale-105 transition-transform duration-200"
             />
             <div className="flex items-center gap-1.5">
-              <span
-                className={`text-lg font-bold tracking-tight font-sans uppercase transition-colors ${
-                  isDark ? 'text-white' : 'text-gray-950'
-                }`}
-              >
-                VVK <span className={`font-light ${isDark ? 'text-blue-400' : 'text-blue-600'}`}>Industries</span>
+              <span className="text-lg font-bold tracking-tight font-sans uppercase text-white transition-colors">
+                VVK <span className="font-light text-zinc-300">Industries</span>
               </span>
             </div>
           </div>
 
-          {/* Center: Translucent Capsule Pill Navigation */}
+          {/* Center: Clean Architectural Navigation */}
           <nav
-            className={`hidden md:flex items-center rounded-full px-2 py-1 shadow-inner backdrop-blur-md transition-colors ${
-              isDark
-                ? 'bg-[#151e34]/75 border border-white/15'
-                : 'bg-gray-100/90 border border-gray-200/90'
-            }`}
+            aria-label="Primary Navigation"
+            className="hidden lg:flex items-center gap-6"
           >
             {navItems.map((item) => {
               const isActive = currentTab === item.id;
@@ -74,17 +66,16 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
                 <button
                   key={item.id}
                   onClick={() => handleNavClick(item.id)}
-                  className={`px-4 py-1.5 text-xs rounded-full transition-all duration-200 cursor-pointer ${
+                  className={`relative py-2 text-sm whitespace-nowrap transition-colors duration-200 cursor-pointer ${
                     isActive
-                      ? isDark
-                        ? 'bg-blue-600 text-white shadow-md font-extrabold'
-                        : 'bg-[#0e172e] text-white shadow-md font-extrabold'
-                      : isDark
-                        ? 'text-blue-400 font-bold hover:text-white hover:bg-blue-500/20'
-                        : 'text-blue-700 font-bold hover:text-blue-900 hover:bg-blue-50'
+                      ? 'text-white font-semibold'
+                      : 'text-neutral-300 font-medium hover:text-white'
                   }`}
                 >
                   {item.label}
+                  {isActive && (
+                    <span className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-zinc-200" />
+                  )}
                 </button>
               );
             })}

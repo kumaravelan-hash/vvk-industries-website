@@ -29,7 +29,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({ setTab, onOpenQuoteModal }
   return (
     <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
       {/* Hero Banner */}
-      <section className="relative min-h-[420px] lg:min-h-[480px] flex items-center justify-center overflow-hidden px-4 text-center">
+      <section className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden px-4 text-center">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/hero-building.jpg"

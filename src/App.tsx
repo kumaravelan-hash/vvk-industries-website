@@ -4,7 +4,6 @@ import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { ServicePage } from './pages/ServicePage';
-import { ProjectsPage } from './pages/ProjectsPage';
 import { ProductsPage } from './pages/ProductsPage';
 import { AlbumPage } from './pages/AlbumPage';
 import { ContactPage } from './pages/ContactPage';
@@ -23,7 +22,7 @@ function AppContent() {
   useEffect(() => {
     const handleHashChange = () => {
       const hash = window.location.hash.replace('#', '');
-      if (['home', 'about', 'service', 'projects', 'products', 'album', 'contact'].includes(hash)) {
+      if (['home', 'about', 'service', 'products', 'album', 'contact'].includes(hash)) {
         setCurrentTab(hash);
       }
     };
@@ -41,6 +40,52 @@ function AppContent() {
     window.location.hash = tab;
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
+
+  useEffect(() => {
+    const seoMap: Record<string, { title: string; description: string }> = {
+      home: {
+        title: 'VVK Industries Private Limited | Precision Automation & Tyre Machinery (Since 1984)',
+        description:
+          'VVK Industries Private Limited (group heritage since 1984, incorporated 2022) manufactures Special Purpose Machines (SPMs), tyre building machinery, and industrial automation in Chennai, India.',
+      },
+      about: {
+        title: 'About Us | VVK Industries Private Limited | Chennai, India',
+        description:
+          'Learn about VVK Industries Private Limited (CIN: U29190TN2022PTC149865), our heritage since 1984, leadership team, and 11,000+ sq.ft. manufacturing facility in Chennai.',
+      },
+      service: {
+        title: 'Industrial Engineering & Automation Services | VVK Industries',
+        description:
+          'Custom SPM design, precision CNC machining, installation, calibration, and after-sales maintenance for tyre and automotive manufacturers across India.',
+      },
+      projects: {
+        title: 'Projects & Case Studies | VVK Industries Private Limited',
+        description:
+          '500+ delivered industrial machinery and automation projects for MRF, CEAT, Apollo Tyres, Chevron Oronite, JK Tyres, Gulf Oil, and leading manufacturers.',
+      },
+      products: {
+        title: 'Industrial Machinery & SPM Products | VVK Industries Chennai',
+        description:
+          'Explore tyre building machinery, band building machines, bead flippers, splicing windup units, polymer shredders, and custom SPMs by VVK Industries.',
+      },
+      album: {
+        title: 'Facility & Machinery Gallery | VVK Industries Private Limited',
+        description:
+          'View our Chennai manufacturing facility, infrastructure, precision machinery, and engineering operations in action.',
+      },
+      contact: {
+        title: 'Contact & Request a Quote | VVK Industries Private Limited',
+        description:
+          'Contact VVK Industries Private Limited in Manali / Madhavaram Milk Colony, Chennai. Call +91-9884041145 or email info@vvkindustries.com.',
+      },
+    };
+    const meta = seoMap[currentTab] || seoMap.home;
+    document.title = meta.title;
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) {
+      descEl.setAttribute('content', meta.description);
+    }
+  }, [currentTab]);
 
   const handleOpenQuote = (product?: string) => {
     setQuoteProduct(product || '');
@@ -71,9 +116,6 @@ function AppContent() {
         {currentTab === 'service' && (
           <ServicePage setTab={handleSetTab} onOpenQuoteModal={handleOpenQuote} />
         )}
-        {currentTab === 'projects' && (
-          <ProjectsPage setTab={handleSetTab} onOpenQuoteModal={handleOpenQuote} />
-        )}
         {currentTab === 'products' && (
           <ProductsPage onOpenQuoteModal={handleOpenQuote} />
         )}
@@ -95,30 +137,46 @@ function AppContent() {
         preselectedProduct={quoteProduct}
       />
 
-      {/* Floating Emergency Contact Bar */}
-      <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+      {/* Unified Non-Overlapping Contact Dock */}
+      <div
+        className={`fixed bottom-4 right-4 z-40 inline-flex items-center gap-1.5 p-1.5 rounded-full border backdrop-blur-md shadow-xl transition-colors ${
+          isDark
+            ? 'bg-[#0b1326]/90 border-white/15 text-white'
+            : 'bg-white/95 border-gray-200 text-gray-900'
+        }`}
+        role="region"
+        aria-label="Quick Contact Dock"
+      >
         <a
-          href={`https://wa.me/918047547168?text=Hello%20VVK%20Industries,%20I%20am%20interested%20in%20your%20industrial%20machinery.`}
+          href={`https://wa.me/919884041145?text=Hello%20VVK%20Industries,%20I%20would%20like%20to%20inquire%20about%20your%20industrial%20machinery.`}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white flex items-center justify-center shadow-2xl transition hover:scale-110 active:scale-95 group"
+          className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition"
           aria-label="WhatsApp VVK Industries"
         >
-          <MessageCircle className="w-6 h-6" />
-          <span className="sr-only">WhatsApp Inquiry</span>
+          <MessageCircle className="w-4 h-4 shrink-0" />
+          <span className="hidden sm:inline">WhatsApp</span>
         </a>
 
         <a
           href={`tel:${COMPANY_INFO.phone}`}
-          className={`hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full backdrop-blur-md border text-xs font-mono font-medium shadow-xl transition ${
+          className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs font-mono font-medium transition ${
             isDark
-              ? 'bg-[#0a1226]/90 border-white/20 text-white hover:bg-blue-600'
-              : 'bg-white border-gray-300 text-gray-900 hover:bg-gray-100 shadow-md'
+              ? 'hover:bg-white/10 text-slate-200'
+              : 'hover:bg-gray-100 text-gray-800'
           }`}
+          aria-label={`Call ${COMPANY_INFO.phone}`}
         >
-          <Phone className="w-3.5 h-3.5 text-blue-500" />
-          <span>Call: {COMPANY_INFO.phoneDisplay}</span>
+          <Phone className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400 shrink-0" />
+          <span className="hidden md:inline">{COMPANY_INFO.phone}</span>
         </a>
+
+        <button
+          onClick={() => handleOpenQuote()}
+          className="px-3.5 py-2 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition cursor-pointer"
+        >
+          Get Quote
+        </button>
       </div>
     </div>
   );

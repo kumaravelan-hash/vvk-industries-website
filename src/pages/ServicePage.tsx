@@ -46,7 +46,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
           - Headline: "Industrial Solutions Built for Performance"
           - Subtext: "From precision manufacturing to expert maintenance, we deliver end-to-end machinery solutions that improve productivity, efficiency, and long-term business growth."
          ========================================================================= */}
-      <section className="relative min-h-[500px] lg:min-h-[580px] flex items-start justify-center overflow-hidden px-4 sm:px-6 lg:px-8 pt-24 pb-16 bg-[#0a1020] text-white">
+      <section className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-8 pt-24 pb-16 bg-[#0a1020] text-white">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/service-truck.jpg"

@@ -11,7 +11,7 @@ interface HomePageProps {
   onOpenQuoteModal: (product?: string) => void;
 }
 
-export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal: _onOpenQuoteModal }) => {
+export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) => {
   return (
     <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
 
@@ -22,57 +22,163 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal: _o
           - Main heading, supporting description, and white CTA button "Contact Us ->"
           - Bottom Right micro: "Visit Online" indicator
          ========================================================================= */}
-      <section className="relative min-h-[580px] lg:min-h-[660px] flex items-end justify-start overflow-hidden px-4 sm:px-6 lg:px-8 pb-16 pt-20">
-        {/* Background Image with Dark Gradient Overlay */}
+      <section className="relative min-h-[calc(100vh-5rem)] flex items-end justify-start overflow-hidden px-4 sm:px-6 lg:px-8 pb-16 pt-20">
+        {/* Background Image with Strong Directional Scrim */}
         <div className="absolute inset-0 z-0">
           <img
             src="/images/hero-building.jpg"
-            alt="VVK Industries Industrial Architecture"
-            className="w-full h-full object-cover object-center filter brightness-[0.7] contrast-110"
+            alt="VVK Industries Private Limited manufacturing facility in Chennai"
+            className="w-full h-full object-cover object-center filter brightness-[0.65] contrast-110"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
-          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-transparent to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/15"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/35 to-transparent"></div>
         </div>
 
-        {/* Hero Content matching reference */}
+        {/* Hero Content */}
         <div className="relative z-10 max-w-7xl mx-auto w-full">
           <div className="max-w-2xl space-y-5 text-white">
-            
+            <span className="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-widest text-blue-300 bg-slate-950/60 border border-white/15 px-3.5 py-1 rounded-full backdrop-blur-sm">
+              Heritage Since 1984 • Incorporated 2022 • Chennai, India
+            </span>
+
             {/* Main Hero Heading */}
-            <h1 className="text-3xl sm:text-5xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              Powering Industries with Precision.<br />
+            <h1 className="text-3xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight text-white">
+              Powering Industries with Precision.{' '}
               <span>Manufacturing Machines You Can Trust.</span>
             </h1>
 
             {/* Supporting Description */}
-            <p className="text-sm sm:text-base text-gray-200 leading-relaxed font-normal max-w-xl">
-              Delivering world-class industrial machinery engineered for reliability, efficiency, and long-term performance.
+            <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal max-w-xl">
+              Delivering world-class Special Purpose Machines, tyre-building machinery, and industrial automation engineered for reliability, efficiency, and long-term performance.
             </p>
 
-            {/* White Pill CTA Button "Contact Us ->" */}
-            <div className="pt-2">
+            {/* Primary & Secondary CTAs */}
+            <div className="pt-2 flex flex-wrap items-center gap-3">
               <button
                 onClick={() => setTab('contact')}
-                className="group inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-gray-950 bg-white hover:bg-gray-100 shadow-xl transition-all duration-200 active:scale-95"
+                className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider text-gray-950 bg-white hover:bg-gray-100 shadow-xl transition-all duration-200 active:scale-95 cursor-pointer"
               >
                 <span>Contact Us</span>
                 <span className="text-gray-950 group-hover:translate-x-1 transition-transform">→</span>
               </button>
+              <button
+                onClick={() => setTab('products')}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider text-white bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-sm transition-all duration-200 cursor-pointer"
+              >
+                <span>Explore Products</span>
+              </button>
+              <button
+                onClick={() => onOpenQuoteModal()}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider text-white bg-blue-600 hover:bg-blue-500 shadow-lg transition-all duration-200 cursor-pointer"
+              >
+                <span>Request a Quote</span>
+              </button>
+            </div>
+
+            {/* Compact Industrial Proof Strip */}
+            <div className="pt-6 mt-6 border-t border-white/15 grid grid-cols-3 gap-4 max-w-xl">
+              {[
+                { value: '1984', label: 'Group Heritage' },
+                { value: '500+', label: 'Projects Delivered' },
+                { value: '250+', label: 'Trusted Partners' },
+              ].map((stat) => (
+                <div key={stat.label}>
+                  <div className="text-xl sm:text-2xl font-bold text-white tabular-nums">
+                    {stat.value}
+                  </div>
+                  <div className="text-[11px] font-mono uppercase tracking-wider text-zinc-300">
+                    {stat.label}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </div>
+      </section>
 
-        {/* Bottom Right "Visit Online" indicator matching reference */}
-        <a 
-          href={COMPANY_INFO.websiteUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="absolute bottom-6 right-8 hidden md:flex items-center gap-2 text-xs text-gray-300 hover:text-white font-mono tracking-wider bg-black/40 px-3.5 py-1.5 rounded-full border border-white/10 backdrop-blur-sm transition"
-        >
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-          <span>Visit Online</span>
-          <ArrowUpRight className="w-3.5 h-3.5" />
-        </a>
+      {/* =========================================================================
+          B2B PRODUCT DISCOVERY: CORE MACHINERY CATEGORIES
+         ========================================================================= */}
+      <section className="py-16 bg-slate-50 dark:bg-[#0e1424] text-gray-900 dark:text-white border-b border-gray-200/80 dark:border-white/10 transition-colors">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span className="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600 dark:text-blue-400 block">
+                Core Capabilities
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-950 dark:text-white mt-1">
+                What VVK Industries Builds
+              </h2>
+            </div>
+            <button
+              onClick={() => setTab('products')}
+              className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+            >
+              <span>View Full Product Catalog</span>
+              <ArrowRight className="w-4 h-4" />
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              {
+                title: 'Special Purpose Machines (SPMs)',
+                industry: 'Automotive & Industrial',
+                capability: 'Custom-engineered assembly, testing, and traceability systems.',
+                product: 'Special Purpose Machines (SPMs)',
+              },
+              {
+                title: 'Tyre-Building Machinery',
+                industry: 'Tyre & Rubber Manufacturing',
+                capability: 'Band builders, bead flippers, splicing windups, and ply units.',
+                product: 'Tyre Building Machinery',
+              },
+              {
+                title: 'Industrial Automation',
+                industry: 'Process & Packaging Plants',
+                capability: 'PLC-controlled conveyors, handling lines, and automated cells.',
+                product: 'Industrial Automation',
+              },
+              {
+                title: 'CNC & Precision Tooling',
+                industry: 'Tier-1 OEMs & Aerospace',
+                capability: 'Calibrated gauges, jigs, fixtures, and tight-tolerance components.',
+                product: 'CNC & Precision Tooling',
+              },
+            ].map((cat) => (
+              <div
+                key={cat.title}
+                className="bg-white dark:bg-[#121a30] rounded-2xl border border-gray-200/90 dark:border-white/10 p-6 flex flex-col justify-between gap-4 shadow-sm hover:shadow-md transition"
+              >
+                <div className="space-y-2.5">
+                  <span className="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
+                    {cat.industry}
+                  </span>
+                  <h3 className="text-lg font-bold text-gray-950 dark:text-white">
+                    {cat.title}
+                  </h3>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                    {cat.capability}
+                  </p>
+                </div>
+                <div className="pt-3 border-t border-gray-100 dark:border-white/10 flex items-center justify-between">
+                  <button
+                    onClick={() => onOpenQuoteModal(cat.product)}
+                    className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+                  >
+                    Request Quote →
+                  </button>
+                  <button
+                    onClick={() => setTab('products')}
+                    className="text-xs font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white cursor-pointer"
+                  >
+                    Details
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* =========================================================================
@@ -114,7 +220,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal: _o
               {/* Clean Company Fact Summary */}
               <div className="pt-4 border-t border-gray-100 dark:border-white/10 text-xs text-gray-500 dark:text-gray-400 font-mono space-y-1.5">
                 <p>
-                  <span className="font-semibold text-gray-900 dark:text-white">Official Name:</span> {COMPANY_INFO.name} • <span className="font-semibold text-gray-900 dark:text-white">Established:</span> Since 1984
+                  <span className="font-semibold text-gray-900 dark:text-white">Official Name:</span> {COMPANY_INFO.name} • <span className="font-semibold text-gray-900 dark:text-white">Heritage:</span> Group since 1984 (Incorporated 2022, CIN: {COMPANY_INFO.cin})
                 </p>
                 <p>
                   <span className="font-semibold text-gray-900 dark:text-white">Registered Address:</span> {COMPANY_INFO.address.full}
@@ -290,7 +396,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal: _o
               [ 03 ]
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-950 dark:text-white mt-1">
-              Our Trusted Partner's
+              Our Trusted Partners
             </h2>
           </div>
 
