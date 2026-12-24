@@ -28,7 +28,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       root.classList.add('dark');
       root.classList.remove('light');
       root.setAttribute('data-theme', 'dark');
-      document.body.style.backgroundColor = '#0b0f19';
+      document.body.style.backgroundColor = '#000000';
       document.body.style.color = '#ffffff';
     } else {
       root.classList.remove('dark');

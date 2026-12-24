@@ -25,7 +25,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onOpenQuoteModal }) 
   });
 
   return (
-    <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white py-16 transition-colors">
+    <div className="bg-white dark:bg-[#000000] text-gray-900 dark:text-white py-16 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Header */}
@@ -73,7 +73,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onOpenQuoteModal }) 
                 className={`px-4 py-2 rounded-full text-xs font-medium transition flex items-center gap-1.5 ${
                   selectedCat === c
                     ? 'bg-blue-600 text-white font-semibold shadow-md shadow-blue-600/30'
-                    : 'bg-gray-100 dark:bg-[#121a30] text-gray-700 dark:text-gray-300 hover:text-gray-950 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-[#182342] border border-gray-200 dark:border-white/5'
+                    : 'bg-gray-100 dark:bg-[#141414] text-gray-700 dark:text-gray-300 hover:text-gray-950 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-[#182342] border border-gray-200 dark:border-white/5'
                 }`}
               >
                 <span>{c}</span>

@@ -95,7 +95,7 @@ function AppContent() {
   return (
     <div
       className={`min-h-screen flex flex-col font-sans selection:bg-blue-600 selection:text-white antialiased transition-colors duration-200 ${
-        isDark ? 'bg-[#0b0f19] text-white' : 'bg-white text-gray-900'
+        isDark ? 'bg-[#000000] text-white' : 'bg-white text-gray-900'
       }`}
     >
       {/* Multipage Header */}
@@ -141,7 +141,7 @@ function AppContent() {
       <div
         className={`fixed bottom-4 right-4 z-40 inline-flex items-center gap-1.5 p-1.5 rounded-full border backdrop-blur-md shadow-xl transition-colors ${
           isDark
-            ? 'bg-[#0b1326]/90 border-white/15 text-white'
+            ? 'bg-[#0a0a0a]/90 border-white/15 text-white'
             : 'bg-white/95 border-gray-200 text-gray-900'
         }`}
         role="region"

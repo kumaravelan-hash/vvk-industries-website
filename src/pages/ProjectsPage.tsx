@@ -11,7 +11,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ setTab, onOpenQuoteM
   const [activeModalProject, setActiveModalProject] = useState<typeof PROJECTS_LIST[0] | null>(null);
 
   return (
-    <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+    <div className="bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
 
       {/* =========================================================================
           HERO BANNER (Strictly matching Screenshot 4 layout)
@@ -57,7 +57,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ setTab, onOpenQuoteM
           - Right: "Every project reflects our commitment to quality, innovation, and customer satisfaction..."
           - 3 Column Clean White cards below
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start border-b border-gray-200 dark:border-white/10 pb-12">
@@ -78,7 +78,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ setTab, onOpenQuoteM
             {PROJECTS_LIST.map((project) => (
               <div
                 key={project.id}
-                className="bg-white dark:bg-[#121a30] rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 shadow-md flex flex-col justify-between hover:shadow-xl hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
+                className="bg-white dark:bg-[#141414] rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 shadow-md flex flex-col justify-between hover:shadow-xl hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
               >
                 <div>
                   {/* Clean card image thumbnail */}

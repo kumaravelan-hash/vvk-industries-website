@@ -54,7 +54,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
   };
 
   return (
-    <div className={`transition-colors duration-200 ${isDark ? 'bg-[#0b0f19] text-white' : 'bg-white text-gray-900'}`}>
+    <div className={`transition-colors duration-200 ${isDark ? 'bg-[#000000] text-white' : 'bg-white text-gray-900'}`}>
 
       {/* Hero Contact Card */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -274,7 +274,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
       <section
         className={`py-12 border-t border-b transition-colors duration-200 ${
           isDark
-            ? 'bg-[#080d1a] border-white/10'
+            ? 'bg-[#000000] border-white/10'
             : 'bg-slate-50 border-gray-200'
         }`}
       >

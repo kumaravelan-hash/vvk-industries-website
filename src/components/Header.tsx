@@ -31,7 +31,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
     <header
       className={`sticky top-0 z-50 transition-colors duration-200 backdrop-blur-md ${
         isDark
-          ? 'bg-[#0b0f19]/95 text-white border-b border-white/10'
+          ? 'bg-[#000000]/95 text-white border-b border-white/10'
           : 'bg-[#111318]/95 text-white border-b border-white/10 shadow-sm'
       }`}
     >

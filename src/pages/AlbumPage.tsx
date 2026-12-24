@@ -27,7 +27,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({ setTab, onOpenQuoteModal }
     : COMPANY_ALBUM.filter((item) => item.category === selectedFilter);
 
   return (
-    <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+    <div className="bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
       {/* Hero Banner */}
       <section className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden px-4 text-center">
         <div className="absolute inset-0 z-0">
@@ -68,7 +68,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({ setTab, onOpenQuoteModal }
       </section>
 
       {/* Main Album Section - Multi-theme Support */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
           {/* Header & Filter Controls */}
@@ -108,7 +108,7 @@ export const AlbumPage: React.FC<AlbumPageProps> = ({ setTab, onOpenQuoteModal }
             {filteredItems.map((item) => (
               <div
                 key={item.id}
-                className="bg-white dark:bg-[#121a30] rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 shadow-md flex flex-col justify-between hover:shadow-xl hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
+                className="bg-white dark:bg-[#141414] rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 shadow-md flex flex-col justify-between hover:shadow-xl hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
               >
                 <div>
                   <div className="relative h-60 overflow-hidden bg-gray-100 dark:bg-slate-900 cursor-pointer" onClick={() => setActiveMediaModal(item)}>

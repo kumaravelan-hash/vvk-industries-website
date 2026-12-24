@@ -54,7 +54,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
   };
 
   return (
-    <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+    <div className="bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
       
       {/* =========================================================================
           HERO BANNER (Strictly matching Screenshot 2 layout)
@@ -89,7 +89,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
           - Card 2: Drive Innovation
           - Card 3: Customer Success
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
           <div className="text-center space-y-2">
@@ -152,7 +152,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
           - Left: What We Do + paragraph + pill button "Contact Us ->"
           - Right: Horizontal image gallery with navigation arrows < and >
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white border-t border-gray-100 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white border-t border-gray-100 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             
@@ -227,7 +227,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
           - Left: Architectural worm's-eye view of tall skyscrapers / factory buildings
           - Right: 4 Feature items with dark round icons
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white border-t border-gray-100 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white border-t border-gray-100 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             
@@ -332,7 +332,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
       {/* =========================================================================
           KEY NUMBERS / METRICS (Strictly matching Screenshot 2 layout)
          ========================================================================= */}
-      <section className="py-20 bg-gray-50 dark:bg-[#0e1424] border-t border-gray-200 dark:border-white/10 text-gray-900 dark:text-white transition-colors">
+      <section className="py-20 bg-gray-50 dark:bg-[#0a0a0a] border-t border-gray-200 dark:border-white/10 text-gray-900 dark:text-white transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-6">
@@ -399,7 +399,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
       {/* =========================================================================
           DETAILED STATUTORY PROFILE & FACTSHEET (Clean Light Corporate Theme)
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white border-t border-gray-200 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white border-t border-gray-200 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">

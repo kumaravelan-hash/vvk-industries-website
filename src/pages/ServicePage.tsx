@@ -38,7 +38,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
   };
 
   return (
-    <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+    <div className="bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
       
       {/* =========================================================================
           HERO BANNER (Strictly matching Screenshot 3 layout)
@@ -46,14 +46,14 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
           - Headline: "Industrial Solutions Built for Performance"
           - Subtext: "From precision manufacturing to expert maintenance, we deliver end-to-end machinery solutions that improve productivity, efficiency, and long-term business growth."
          ========================================================================= */}
-      <section className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-8 pt-24 pb-16 bg-[#0a1020] text-white">
+      <section className="relative min-h-[calc(100vh-5rem)] flex items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-8 pt-24 pb-16 bg-[#0a0a0a] text-white">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/service-truck.jpg"
             alt="VVK Industries Commercial Logistics Truck"
             className="w-full h-full object-cover object-center filter brightness-[0.75] contrast-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0a1020]/90 via-[#0a1020]/40 to-transparent"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/90 via-[#0a0a0a]/40 to-transparent"></div>
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto w-full text-center space-y-4 pt-4">
@@ -73,7 +73,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
           - Paragraph: "We provide comprehensive manufacturing and engineering services tailored to meet the unique requirements of modern industries. Every solution is designed for reliability, efficiency, and long-term performance."
           - Two Buttons: "Contact Us ->" + "About Us"
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
           <div className="text-center max-w-3xl mx-auto space-y-4">
@@ -116,7 +116,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
             {SERVICES_LIST.map((srv) => (
               <div
                 key={srv.number}
-                className="bg-white dark:bg-[#121a30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/50 dark:shadow-none flex flex-col justify-between space-y-6 hover:-translate-y-1 hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
+                className="bg-white dark:bg-[#141414] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/50 dark:shadow-none flex flex-col justify-between space-y-6 hover:-translate-y-1 hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
               >
                 <div>
                   <div className="flex items-center justify-between">
@@ -164,7 +164,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
       {/* =========================================================================
           WHY CHOOSE OUR SERVICES - ORBITAL / CIRCULAR INFOGRAPHIC
          ========================================================================= */}
-      <section className="py-20 bg-gray-50 dark:bg-[#0e1424] border-t border-b border-gray-200 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-gray-50 dark:bg-[#0a0a0a] border-t border-b border-gray-200 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
           <div className="text-center space-y-2">
@@ -191,22 +191,22 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
             </div>
 
             {/* 4 Surrounding Circles */}
-            <div className="absolute top-2 left-2 sm:left-10 w-44 h-44 rounded-full bg-white dark:bg-[#121a30] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
+            <div className="absolute top-2 left-2 sm:left-10 w-44 h-44 rounded-full bg-white dark:bg-[#141414] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
               <span className="text-xs sm:text-sm font-bold text-gray-950 dark:text-white">Certified Engineers</span>
               <span className="text-[10px] text-gray-500 dark:text-gray-400 mt-1">30+ Years Precision Tooling Experience</span>
             </div>
 
-            <div className="absolute top-2 right-2 sm:right-10 w-44 h-44 rounded-full bg-white dark:bg-[#121a30] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
+            <div className="absolute top-2 right-2 sm:right-10 w-44 h-44 rounded-full bg-white dark:bg-[#141414] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
               <span className="text-xs sm:text-sm font-bold text-gray-950 dark:text-white">Premium Quality</span>
               <span className="text-[10px] text-gray-500 dark:text-gray-400 mt-1">100% Calibrated ISO & Traceable QA</span>
             </div>
 
-            <div className="absolute bottom-2 left-2 sm:left-10 w-44 h-44 rounded-full bg-white dark:bg-[#121a30] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
+            <div className="absolute bottom-2 left-2 sm:left-10 w-44 h-44 rounded-full bg-white dark:bg-[#141414] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
               <span className="text-xs sm:text-sm font-bold text-gray-950 dark:text-white">Customized Solutions</span>
               <span className="text-[10px] text-gray-500 dark:text-gray-400 mt-1">Tailored SPM Workflows & CAD Design</span>
             </div>
 
-            <div className="absolute bottom-2 right-2 sm:right-10 w-44 h-44 rounded-full bg-white dark:bg-[#121a30] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
+            <div className="absolute bottom-2 right-2 sm:right-10 w-44 h-44 rounded-full bg-white dark:bg-[#141414] border border-gray-200 dark:border-white/10 shadow-xl flex flex-col items-center justify-center p-4 text-center z-10 hover:border-blue-400 transition">
               <span className="text-xs sm:text-sm font-bold text-gray-950 dark:text-white">Fast Support</span>
               <span className="text-[10px] text-gray-500 dark:text-gray-400 mt-1">90% Verified Call Response Rate</span>
             </div>
@@ -219,7 +219,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
       {/* =========================================================================
           OUR SERVICE PROCESS & SHOP-FLOOR IMAGE
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           
           <div className="text-center max-w-3xl mx-auto space-y-4">
@@ -268,7 +268,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
       {/* =========================================================================
           FREQUENTLY ASKED QUESTIONS
          ========================================================================= */}
-      <section className="py-20 bg-gray-50 dark:bg-[#0e1424] border-t border-gray-200 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-gray-50 dark:bg-[#0a0a0a] border-t border-gray-200 dark:border-white/10 transition-colors">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           
           <div className="text-center space-y-2">
@@ -287,7 +287,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ setTab, onOpenQuoteMod
               return (
                 <div
                   key={index}
-                  className="bg-white dark:bg-[#121a30] rounded-xl border border-gray-200 dark:border-white/10 shadow-sm overflow-hidden transition"
+                  className="bg-white dark:bg-[#141414] rounded-xl border border-gray-200 dark:border-white/10 shadow-sm overflow-hidden transition"
                 >
                   <button
                     onClick={() => toggleFaq(index)}

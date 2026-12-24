@@ -13,7 +13,7 @@ interface HomePageProps {
 
 export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) => {
   return (
-    <div className="bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+    <div className="bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
 
       {/* =========================================================================
           HERO SECTION (Strictly matching reference screenshot)
@@ -99,7 +99,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
       {/* =========================================================================
           B2B PRODUCT DISCOVERY: CORE MACHINERY CATEGORIES
          ========================================================================= */}
-      <section className="py-16 bg-slate-50 dark:bg-[#0e1424] text-gray-900 dark:text-white border-b border-gray-200/80 dark:border-white/10 transition-colors">
+      <section className="py-16 bg-slate-50 dark:bg-[#0a0a0a] text-gray-900 dark:text-white border-b border-gray-200/80 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
@@ -148,7 +148,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
             ].map((cat) => (
               <div
                 key={cat.title}
-                className="bg-white dark:bg-[#121a30] rounded-2xl border border-gray-200/90 dark:border-white/10 p-6 flex flex-col justify-between gap-4 shadow-sm hover:shadow-md transition"
+                className="bg-white dark:bg-[#141414] rounded-2xl border border-gray-200/90 dark:border-white/10 p-6 flex flex-col justify-between gap-4 shadow-sm hover:shadow-md transition"
               >
                 <div className="space-y-2.5">
                   <span className="inline-block text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
@@ -187,7 +187,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
           - Left: [ 01 ] Company Overview + pill button "About Us ->"
           - Right: Founded description paragraph
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white border-b border-gray-100 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white border-b border-gray-100 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             
@@ -244,7 +244,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
             1) Dark blue brand card "VVK Industries" with metallic logo
             2) Highlight card with industrial yellow piping / facility "Excellence in Industrial Innovation"
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white border-b border-gray-100 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white border-b border-gray-100 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           
           <div>
@@ -388,7 +388,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
           - Header: [ 03 ] Our Trusted Partner's
           - 3x3 Grid of white cards with light borders
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white border-b border-gray-100 dark:border-white/10 transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white border-b border-gray-100 dark:border-white/10 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           
           <div>
@@ -403,20 +403,20 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
           {/* Partner cards: MRF, CEAT, Apollo Tyres, Oronite, JK Tyres, Gulf Oil, Enzolt Energy, Valvoline, Prasol Chemicals, Excel Industries */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
-              { name: 'MRF', logo: '/images/mrf-madras-rubber-factory-logo.png' },
+              { name: 'MRF', logo: '/images/mrf-madras-rubber-factory-logo.webp' },
               { name: 'CEAT', logo: '/images/partners/ceat.svg' },
-              { name: 'Apollo Tyres', logo: '/images/apollo-logo-enhanced.png' },
-              { name: 'Chevron Oronite', logo: '/images/chevron-oronite-logo-enhanced.png' },
-              { name: 'JK Tyres', logo: '/images/jk-tyre-logo-enhanced.png' },
-              { name: 'Gulf Oil', logo: '/images/gulf-logo-enhanced.png' },
-              { name: 'Enzolt Energy', logo: '/images/enzolt-energy-logo-enhanced.png' },
-              { name: 'Valvoline', logo: '/images/valvoline-logo-enhanced.png' },
-              { name: 'Prasol Chemicals', logo: '/images/prasol-logo-enhanced.png' },
-              { name: 'Excel Industries', logo: '/images/excel-logo-enhanced.png' },
+              { name: 'Apollo Tyres', logo: '/images/apollo-logo-enhanced.webp' },
+              { name: 'Chevron Oronite', logo: '/images/chevron-oronite-logo-enhanced.webp' },
+              { name: 'JK Tyres', logo: '/images/jk-tyre-logo-enhanced.webp' },
+              { name: 'Gulf Oil', logo: '/images/gulf-logo-enhanced.webp' },
+              { name: 'Enzolt Energy', logo: '/images/enzolt-energy-logo-enhanced.webp' },
+              { name: 'Valvoline', logo: '/images/valvoline-logo-enhanced.webp' },
+              { name: 'Prasol Chemicals', logo: '/images/prasol-logo-enhanced.webp' },
+              { name: 'Excel Industries', logo: '/images/excel-logo-enhanced.webp' },
             ].map((partner) => (
               <div
                 key={partner.name}
-                className="bg-white dark:bg-[#121a30] rounded-2xl border border-gray-200/80 dark:border-white/10 p-6 sm:p-8 flex items-center justify-center min-h-[140px] shadow-sm hover:shadow-md transition duration-200 group"
+                className="bg-white dark:bg-[#141414] rounded-2xl border border-gray-200/80 dark:border-white/10 p-6 sm:p-8 flex items-center justify-center min-h-[140px] shadow-sm hover:shadow-md transition duration-200 group"
               >
                 <img
                   src={partner.logo}
@@ -436,7 +436,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
           - Left: [ 04 ] Our Service + description + dark pill button "Contact Us ->"
           - Right: 3-image collage (1 tall left, 2 stacked right)
          ========================================================================= */}
-      <section className="py-20 bg-white dark:bg-[#0b0f19] text-gray-900 dark:text-white transition-colors">
+      <section className="py-20 bg-white dark:bg-[#000000] text-gray-900 dark:text-white transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             
