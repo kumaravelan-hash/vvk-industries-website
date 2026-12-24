@@ -6,6 +6,7 @@ import { AboutPage } from './pages/AboutPage';
 import { ServicePage } from './pages/ServicePage';
 import { ProductsPage } from './pages/ProductsPage';
 import { AlbumPage } from './pages/AlbumPage';
+import { CareersPage } from './pages/CareersPage';
 import { ContactPage } from './pages/ContactPage';
 import { QuoteModal } from './components/QuoteModal';
 import { Phone, MessageCircle } from 'lucide-react';
@@ -22,7 +23,7 @@ function AppContent() {
   useEffect(() => {
     const handleHashChange = () => {
       const hash = window.location.hash.replace('#', '');
-      if (['home', 'about', 'service', 'products', 'album', 'contact'].includes(hash)) {
+      if (['home', 'about', 'service', 'products', 'album', 'careers', 'contact'].includes(hash)) {
         setCurrentTab(hash);
       }
     };
@@ -73,6 +74,11 @@ function AppContent() {
         description:
           'View our Chennai manufacturing facility, infrastructure, precision machinery, and engineering operations in action.',
       },
+      careers: {
+        title: 'Careers | VMC Programmer cum Operator | VVK Industries Chennai',
+        description:
+          'Apply for VMC Programmer cum Operator at VVK Industries Private Limited in Madhavaram, Chennai. Package starts from 4 LPA with accommodation & lunch.',
+      },
       contact: {
         title: 'Contact & Request a Quote | VVK Industries Private Limited',
         description:
@@ -122,6 +128,7 @@ function AppContent() {
         {currentTab === 'album' && (
           <AlbumPage setTab={handleSetTab} onOpenQuoteModal={handleOpenQuote} />
         )}
+        {currentTab === 'careers' && <CareersPage />}
         {currentTab === 'contact' && (
           <ContactPage onOpenQuoteModal={() => handleOpenQuote()} />
         )}

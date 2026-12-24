@@ -19,6 +19,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
     { id: 'service', label: 'Service' },
     { id: 'products', label: 'Our Products' },
     { id: 'album', label: 'Our Albums' },
+    { id: 'careers', label: 'Careers' },
   ];
 
   const handleNavClick = (id: string) => {
