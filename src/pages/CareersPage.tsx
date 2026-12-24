@@ -29,53 +29,17 @@ export const CareersPage: React.FC = () => {
   const [availability, setAvailability] = useState('Immediate Joiner');
   const [notes, setNotes] = useState('');
   const [resumeFile, setResumeFile] = useState<File | null>(null);
-  const [sending, setSending] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState('');
+  const [showSuccessModal, setShowSuccessModal] = useState(false);
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setSending(true);
-    setError('');
-    setSubmitted(false);
-
-    const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 12000);
-
-    try {
-      const formData = new FormData();
-      formData.append('_subject', `Job Application: VMC Programmer cum Operator - ${name}`);
-      formData.append('_captcha', 'false');
-      formData.append('Position', 'VMC Programmer cum Operator');
-      formData.append('Name', name);
-      formData.append('Email', email);
-      formData.append('Phone', phone);
-      formData.append('Experience', experience);
-      formData.append('Availability', availability);
-      formData.append('Notes', notes || 'N/A');
-      if (resumeFile) {
-        formData.append('attachment', resumeFile);
-      }
-
-      const res = await fetch('https://formsubmit.co/ajax/hr@vvkindustries.com', {
-        method: 'POST',
-        body: formData,
-        signal: controller.signal,
-      });
-
-      if (!res.ok) throw new Error('Failed to send application');
-      setSubmitted(true);
+  const handleFormSubmit = () => {
+    setTimeout(() => {
+      setShowSuccessModal(true);
       setName('');
       setEmail('');
       setPhone('');
       setNotes('');
       setResumeFile(null);
-    } catch {
-      setError('Could not send application right now. Please try again or email hr@vvkindustries.com.');
-    } finally {
-      clearTimeout(timeoutId);
-      setSending(false);
-    }
+    }, 300);
   };
 
   return (
@@ -253,10 +217,13 @@ export const CareersPage: React.FC = () => {
                 </h3>
               </div>
 
+              <iframe name="careers_submit_frame" className="hidden" title="Application Submission" />
               <form
                 action="https://formsubmit.co/hr@vvkindustries.com"
                 method="POST"
                 encType="multipart/form-data"
+                target="careers_submit_frame"
+                onSubmit={handleFormSubmit}
                 className="space-y-4"
               >
                 <input type="hidden" name="_subject" value="Job Application: VMC Programmer cum Operator" />
@@ -388,6 +355,34 @@ export const CareersPage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Application Received Popup Modal */}
+      {showSuccessModal && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="app-received-title"
+        >
+          <div className="w-full max-w-md rounded-2xl bg-white dark:bg-[#111111] border border-gray-200 dark:border-white/15 p-6 sm:p-8 text-center shadow-2xl space-y-4">
+            <div className="w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-500 flex items-center justify-center mx-auto">
+              <CheckCircle2 className="w-7 h-7" />
+            </div>
+            <h3 id="app-received-title" className="text-2xl font-bold text-gray-950 dark:text-white">
+              Application Received
+            </h3>
+            <p className="text-sm text-gray-600 dark:text-zinc-300 leading-relaxed">
+              Thank you for applying for the <span className="font-semibold text-gray-900 dark:text-white">VMC Programmer cum Operator</span> position. Our HR team will review your resume and contact you shortly.
+            </p>
+            <button
+              onClick={() => setShowSuccessModal(false)}
+              className="w-full py-2.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold uppercase tracking-wider transition cursor-pointer"
+            >
+              Done
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
