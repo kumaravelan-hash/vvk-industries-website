@@ -50,7 +50,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onOpenQuoteModal }) 
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search catalog..."
-                className="w-full pl-9 pr-4 py-2 rounded-full bg-gray-100 dark:bg-[#151f38] border border-gray-200 dark:border-white/10 text-xs text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:border-blue-500"
+                className="w-full pl-9 pr-4 py-2 rounded-full bg-gray-100 dark:bg-[#141414] border border-gray-200 dark:border-white/10 text-xs text-gray-900 dark:text-white placeholder-gray-400 focus:outline-none focus:border-blue-500"
               />
             </div>
             <button
@@ -73,7 +73,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onOpenQuoteModal }) 
                 className={`px-4 py-2 rounded-full text-xs font-medium transition flex items-center gap-1.5 ${
                   selectedCat === c
                     ? 'bg-blue-600 text-white font-semibold shadow-md shadow-blue-600/30'
-                    : 'bg-gray-100 dark:bg-[#141414] text-gray-700 dark:text-gray-300 hover:text-gray-950 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-[#182342] border border-gray-200 dark:border-white/5'
+                    : 'bg-gray-100 dark:bg-[#141414] text-gray-700 dark:text-gray-300 hover:text-gray-950 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-[#1c1c1c] border border-gray-200 dark:border-white/5'
                 }`}
               >
                 <span>{c}</span>
@@ -92,7 +92,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onOpenQuoteModal }) 
           {filtered.map((prod) => (
             <div
               key={prod.id}
-              className="bg-white dark:bg-[#10172e] rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 flex flex-col justify-between shadow-md hover:shadow-xl hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
+              className="bg-white dark:bg-[#111111] rounded-2xl overflow-hidden border border-gray-200 dark:border-white/10 flex flex-col justify-between shadow-md hover:shadow-xl hover:border-blue-300 dark:hover:border-blue-500/50 transition duration-300 group"
             >
               <div>
                 <div className="relative h-56 overflow-hidden bg-gray-100 dark:bg-slate-900">
@@ -159,7 +159,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onOpenQuoteModal }) 
         </div>
 
         {/* Bottom Fast Action Bar */}
-        <div className="p-6 rounded-2xl bg-gray-50 dark:bg-[#0e1628] border border-gray-200 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="p-6 rounded-2xl bg-gray-50 dark:bg-[#0a0a0a] border border-gray-200 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
             <h4 className="text-sm font-bold text-gray-950 dark:text-white">Need Custom Dimensions or Bulk Quotation?</h4>
             <p className="text-xs text-gray-600 dark:text-gray-400">Direct technical consultation with our engineering team in Chennai</p>
@@ -186,7 +186,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({ onOpenQuoteModal }) 
       {/* Datasheet Modal */}
       {activeModalProduct && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-fadeIn">
-          <div className="relative w-full max-w-2xl bg-white dark:bg-[#0e162a] border border-gray-200 dark:border-white/20 rounded-2xl shadow-2xl p-6 sm:p-8 text-gray-900 dark:text-white max-h-[90vh] overflow-y-auto">
+          <div className="relative w-full max-w-2xl bg-white dark:bg-[#111111] border border-gray-200 dark:border-white/20 rounded-2xl shadow-2xl p-6 sm:p-8 text-gray-900 dark:text-white max-h-[90vh] overflow-y-auto">
             <button
               onClick={() => setActiveModalProduct(null)}
               className="absolute top-5 right-5 w-8 h-8 rounded-full bg-gray-100 dark:bg-white/10 hover:bg-gray-200 dark:hover:bg-white/20 flex items-center justify-center text-gray-700 dark:text-white transition"

@@ -403,19 +403,23 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
           {/* Partner cards: MRF, CEAT, Apollo Tyres, Oronite, JK Tyres, Gulf Oil, Enzolt Energy, Valvoline, Prasol Chemicals, Excel Industries */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
-              { name: 'MRF', logo: '/images/mrf-madras-rubber-factory-logo.webp' },
-              { name: 'CEAT', logo: '/images/partners/ceat.svg' },
-              { name: 'Apollo Tyres', logo: '/images/apollo-logo-enhanced.webp' },
-              { name: 'Chevron Oronite', logo: '/images/chevron-oronite-logo-enhanced.webp' },
-              { name: 'JK Tyres', logo: '/images/jk-tyre-logo-enhanced.webp' },
-              { name: 'Gulf Oil', logo: '/images/gulf-logo-enhanced.webp' },
-              { name: 'Enzolt Energy', logo: '/images/enzolt-energy-logo-enhanced.webp' },
-              { name: 'Valvoline', logo: '/images/valvoline-logo-enhanced.webp' },
-              { name: 'Prasol Chemicals', logo: '/images/prasol-logo-enhanced.webp' },
-              { name: 'Excel Industries', logo: '/images/excel-logo-enhanced.webp' },
+              { name: 'MRF', logo: '/images/mrf-madras-rubber-factory-logo.webp', url: 'https://www.mrftyres.com/' },
+              { name: 'CEAT', logo: '/images/partners/ceat.svg', url: 'https://www.ceat.com/' },
+              { name: 'Apollo Tyres', logo: '/images/apollo-logo-enhanced.webp', url: 'https://www.apollotyres.com/en-in/' },
+              { name: 'Chevron Oronite', logo: '/images/chevron-oronite-logo-enhanced.webp', url: 'https://www.oronite.com/' },
+              { name: 'JK Tyres', logo: '/images/jk-tyre-logo-enhanced.webp', url: 'https://www.jktyre.com/' },
+              { name: 'Gulf Oil', logo: '/images/gulf-logo-enhanced.webp', url: 'https://india.gulfoilltd.com/' },
+              { name: 'Enzolt Energy', logo: '/images/enzolt-energy-logo-enhanced.webp', url: 'https://www.enzolt.com/' },
+              { name: 'Valvoline', logo: '/images/valvoline-logo-enhanced.webp', url: 'https://www.valvolineglobal.com/en-in/vlsipl/' },
+              { name: 'Prasol Chemicals', logo: '/images/prasol-logo-enhanced.webp', url: 'https://www.prasolchem.com/' },
+              { name: 'Excel Industries', logo: '/images/excel-logo-enhanced.webp', url: 'https://www.excelind.co.in/' },
             ].map((partner) => (
-              <div
+              <a
                 key={partner.name}
+                href={partner.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visit ${partner.name} website`}
                 className="bg-white dark:bg-[#141414] rounded-2xl border border-gray-200/80 dark:border-white/10 p-6 sm:p-8 flex items-center justify-center min-h-[140px] shadow-sm hover:shadow-md transition duration-200 group"
               >
                 <img
@@ -424,7 +428,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
                   className="max-h-16 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
                   loading="lazy"
                 />
-              </div>
+              </a>
             ))}
           </div>
         </div>
