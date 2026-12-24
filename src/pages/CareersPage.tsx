@@ -240,12 +240,6 @@ export const CareersPage: React.FC = () => {
                 <h3 className="text-2xl font-bold text-gray-950 dark:text-white">
                   Submit Your Application
                 </h3>
-                <p className="text-xs text-gray-500 dark:text-zinc-400 flex items-center gap-1.5">
-                  <Mail className="w-3.5 h-3.5" /> Applications go directly to{' '}
-                  <span className="font-mono font-semibold text-gray-900 dark:text-white">
-                    hr@vvkindustries.com
-                  </span>
-                </p>
               </div>
 
               <form onSubmit={handleSubmit} className="space-y-4">
@@ -360,7 +354,7 @@ export const CareersPage: React.FC = () => {
                   className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold uppercase tracking-wider shadow-md transition cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
-                  <span>Send Application to HR</span>
+                  <span>Send Application</span>
                 </button>
 
                 {submitted && (
