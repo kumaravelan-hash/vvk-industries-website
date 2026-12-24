@@ -22,7 +22,7 @@ export const Footer: React.FC<FooterProps> = ({ setTab, onOpenQuoteModal: _onOpe
     <footer
       className={`border-t pt-16 pb-12 transition-colors duration-200 ${
         isDark
-          ? 'bg-[#060b1c] text-gray-300 border-white/10'
+          ? 'bg-[#000000] text-gray-300 border-white/10'
           : 'bg-slate-50 text-gray-700 border-gray-200'
       }`}
     >
@@ -62,7 +62,7 @@ export const Footer: React.FC<FooterProps> = ({ setTab, onOpenQuoteModal: _onOpe
             <div
               className={`rounded-xl p-3 border overflow-hidden shadow-sm transition max-w-md ${
                 isDark
-                  ? 'bg-[#0b1226] border-white/10 hover:border-blue-500/40'
+                  ? 'bg-[#0a0a0a] border-white/10 hover:border-blue-500/40'
                   : 'bg-white border-gray-200 hover:border-blue-400 shadow-sm'
               }`}
             >
@@ -76,7 +76,7 @@ export const Footer: React.FC<FooterProps> = ({ setTab, onOpenQuoteModal: _onOpe
                 <div
                   className={`absolute bottom-2 left-2 backdrop-blur-sm px-2 py-0.5 rounded text-[10px] border flex items-center gap-1.5 pointer-events-none font-mono ${
                     isDark
-                      ? 'bg-[#060b1c]/90 text-gray-200 border-white/10'
+                      ? 'bg-[#000000]/90 text-gray-200 border-white/10'
                       : 'bg-white/95 text-gray-900 border-gray-200 shadow-xs'
                   }`}
                 >
@@ -204,7 +204,7 @@ export const Footer: React.FC<FooterProps> = ({ setTab, onOpenQuoteModal: _onOpe
               href={`tel:${COMPANY_INFO.phone}`}
               className={`flex items-center gap-3 p-2.5 rounded-xl border transition group ${
                 isDark
-                  ? 'bg-[#0b1226] border-white/10 hover:border-blue-500/50 hover:bg-[#101a35]'
+                  ? 'bg-[#0a0a0a] border-white/10 hover:border-blue-500/50 hover:bg-[#141414]'
                   : 'bg-white border-gray-200 hover:border-blue-400 hover:bg-blue-50/40 shadow-xs'
               }`}
             >
@@ -231,13 +231,13 @@ export const Footer: React.FC<FooterProps> = ({ setTab, onOpenQuoteModal: _onOpe
               href={`mailto:${COMPANY_INFO.email}`}
               className={`flex items-center gap-3 p-2.5 rounded-xl border transition group ${
                 isDark
-                  ? 'bg-[#0b1226] border-white/10 hover:border-blue-500/50 hover:bg-[#101a35]'
+                  ? 'bg-[#0a0a0a] border-white/10 hover:border-blue-500/50 hover:bg-[#141414]'
                   : 'bg-white border-gray-200 hover:border-blue-400 hover:bg-blue-50/40 shadow-xs'
               }`}
             >
               <div
                 className={`w-9 h-9 rounded-lg flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition ${
-                  isDark ? 'bg-white text-gray-950' : 'bg-[#0e172e] text-white'
+                  isDark ? 'bg-white text-gray-950' : 'bg-[#111318] text-white'
                 }`}
               >
                 <Mail className="w-4 h-4" />
