@@ -403,14 +403,14 @@ export const HomePage: React.FC<HomePageProps> = ({ setTab, onOpenQuoteModal }) 
           {/* Partner cards: MRF, CEAT, Apollo Tyres, Oronite, JK Tyres, Gulf Oil, Enzolt Energy, Valvoline, Prasol Chemicals, Excel Industries */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
-              { name: 'MRF', logo: '/images/mrf-madras-rubber-factory-logo.webp', url: 'https://www.mrftyres.com/' },
-              { name: 'CEAT', logo: '/images/partners/ceat.svg', url: 'https://www.ceat.com/' },
-              { name: 'Apollo Tyres', logo: '/images/apollo-logo-enhanced.webp', url: 'https://www.apollotyres.com/en-in/' },
-              { name: 'Chevron Oronite', logo: '/images/chevron-oronite-logo-enhanced.webp', url: 'https://www.oronite.com/' },
-              { name: 'JK Tyres', logo: '/images/jk-tyre-logo-enhanced.webp', url: 'https://www.jktyre.com/' },
+              { name: 'MRF', logo: '/images/Mrflogoupdated.webp', url: 'https://www.mrftyres.com/' },
+              { name: 'CEAT', logo: '/images/ceatlogoupdated.webp', url: 'https://www.ceat.com/' },
+              { name: 'Apollo Tyres', logo: '/images/apollotyresupdated.webp', url: 'https://www.apollotyres.com/en-in/' },
+              { name: 'Chevron Oronite', logo: '/images/Oroniteupdated.webp', url: 'https://www.oronite.com/' },
+              { name: 'JK Tyres', logo: '/images/jktyreupdated.webp', url: 'https://www.jktyre.com/' },
               { name: 'Gulf Oil', logo: '/images/gulf-logo-enhanced.webp', url: 'https://india.gulfoilltd.com/' },
-              { name: 'Enzolt Energy', logo: '/images/enzolt-energy-logo-enhanced.webp', url: 'https://www.enzolt.com/' },
-              { name: 'Valvoline', logo: '/images/valvoline-logo-enhanced.webp', url: 'https://www.valvolineglobal.com/en-in/vlsipl/' },
+              { name: 'Enzolt Energy', logo: '/images/Enzoltlogoupdated.webp', url: 'https://www.enzolt.com/' },
+              { name: 'Valvoline', logo: '/images/Valvolinelogoupdated.webp', url: 'https://www.valvolineglobal.com/en-in/vlsipl/' },
               { name: 'Prasol Chemicals', logo: '/images/prasol-logo-enhanced.webp', url: 'https://www.prasolchem.com/' },
               { name: 'Excel Industries', logo: '/images/excel-logo-enhanced.webp', url: 'https://www.excelind.co.in/' },
             ].map((partner) => (
