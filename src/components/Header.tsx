@@ -37,20 +37,20 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, setTab, onOpenQuoteM
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between gap-3 h-20">
           
           {/* Left: VVK Industries Metallic Logo */}
           <div 
             onClick={() => handleNavClick('home')}
-            className="cursor-pointer flex items-center space-x-3 group py-1 shrink-0"
+            className="cursor-pointer flex items-center space-x-2.5 sm:space-x-3 group py-1 shrink-0"
           >
             <img
               src={COMPANY_INFO.logoUrl}
               alt="VVK Industries Logo"
-              className="h-10 sm:h-11 w-auto object-contain drop-shadow-[0_4px_10px_rgba(37,99,235,0.25)] group-hover:scale-105 transition-transform duration-200"
+              className="h-9 sm:h-11 w-auto object-contain drop-shadow-[0_4px_10px_rgba(37,99,235,0.25)] group-hover:scale-105 transition-transform duration-200"
             />
             <div className="flex items-center gap-1.5">
-              <span className="text-lg font-bold tracking-tight font-sans uppercase text-white transition-colors">
+              <span className="text-sm sm:text-lg font-bold tracking-tight font-sans uppercase text-white transition-colors">
                 VVK <span className="font-light text-zinc-300">Industries</span>
               </span>
             </div>

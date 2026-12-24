@@ -253,13 +253,23 @@ export const CareersPage: React.FC = () => {
                 </h3>
               </div>
 
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form
+                action="https://formsubmit.co/hr@vvkindustries.com"
+                method="POST"
+                encType="multipart/form-data"
+                className="space-y-4"
+              >
+                <input type="hidden" name="_subject" value="Job Application: VMC Programmer cum Operator" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_next" value="https://vvkindustries.com/#careers" />
+                <input type="hidden" name="Position" value="VMC Programmer cum Operator" />
                 <div>
                   <label className="block text-xs font-semibold mb-1 text-gray-700 dark:text-zinc-300">
                     Full Name *
                   </label>
                   <input
                     type="text"
+                    name="Name"
                     required
                     value={name}
                     onChange={(e) => setName(e.target.value)}
@@ -275,6 +285,7 @@ export const CareersPage: React.FC = () => {
                     </label>
                     <input
                       type="email"
+                      name="Email"
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
@@ -288,6 +299,7 @@ export const CareersPage: React.FC = () => {
                     </label>
                     <input
                       type="tel"
+                      name="Phone"
                       required
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
@@ -303,6 +315,7 @@ export const CareersPage: React.FC = () => {
                       VMC Experience
                     </label>
                     <select
+                      name="Experience"
                       value={experience}
                       onChange={(e) => setExperience(e.target.value)}
                       className="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-[#18181b] border border-gray-300 dark:border-white/15 text-sm focus:outline-none focus:border-blue-500"
@@ -317,6 +330,7 @@ export const CareersPage: React.FC = () => {
                       Availability
                     </label>
                     <select
+                      name="Availability"
                       value={availability}
                       onChange={(e) => setAvailability(e.target.value)}
                       className="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-[#18181b] border border-gray-300 dark:border-white/15 text-sm focus:outline-none focus:border-blue-500"
@@ -339,6 +353,7 @@ export const CareersPage: React.FC = () => {
                     </span>
                     <input
                       type="file"
+                      name="attachment"
                       required
                       accept=".pdf,.doc,.docx"
                       onChange={(e) => setResumeFile(e.target.files?.[0] || null)}
@@ -353,6 +368,7 @@ export const CareersPage: React.FC = () => {
                   </label>
                   <textarea
                     rows={3}
+                    name="Notes"
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     placeholder="Mention controllers (Fanuc / Siemens / Mitsubishi) & Mastercam version..."
@@ -362,21 +378,11 @@ export const CareersPage: React.FC = () => {
 
                 <button
                   type="submit"
-                  disabled={sending}
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 disabled:opacity-60 text-white text-xs font-semibold uppercase tracking-wider shadow-md transition cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold uppercase tracking-wider shadow-md transition cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
-                  <span>{sending ? 'Sending...' : 'Send Application'}</span>
+                  <span>Send Application</span>
                 </button>
-
-                {submitted && (
-                  <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-                    Application sent successfully!
-                  </p>
-                )}
-                {error && (
-                  <p className="text-xs text-red-500 font-medium">{error}</p>
-                )}
               </form>
             </div>
           </div>
