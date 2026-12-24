@@ -29,42 +29,47 @@ export const CareersPage: React.FC = () => {
   const [availability, setAvailability] = useState('Immediate Joiner');
   const [notes, setNotes] = useState('');
   const [resumeFile, setResumeFile] = useState<File | null>(null);
+  const [sending, setSending] = useState(false);
   const [submitted, setSubmitted] = useState(false);
-  const [applications, setApplications] = useState<SubmittedApplication[]>([]);
+  const [error, setError] = useState('');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const resumeName = resumeFile ? resumeFile.name : 'Not attached';
+    setSending(true);
+    setError('');
+    setSubmitted(false);
 
-    const newApp: SubmittedApplication = {
-      id: `APP-${Date.now().toString().slice(-5)}`,
-      name,
-      email,
-      phone,
-      experience,
-      resumeName,
-      submittedAt: new Date().toLocaleString(),
-    };
-    setApplications((prev) => [newApp, ...prev]);
-    setSubmitted(true);
+    try {
+      const formData = new FormData();
+      formData.append('_subject', `Job Application: VMC Programmer cum Operator - ${name}`);
+      formData.append('Position', 'VMC Programmer cum Operator');
+      formData.append('Name', name);
+      formData.append('Email', email);
+      formData.append('Phone', phone);
+      formData.append('Experience', experience);
+      formData.append('Availability', availability);
+      formData.append('Notes', notes || 'N/A');
+      if (resumeFile) {
+        formData.append('attachment', resumeFile);
+      }
 
-    const subject = encodeURIComponent(
-      `Job Application: VMC Programmer cum Operator - ${name}`
-    );
-    const body = encodeURIComponent(
-      `Position: VMC Programmer cum Operator\n` +
-        `Company: VVK INDUSTRIES PRIVATE LIMITED\n\n` +
-        `Candidate Name: ${name}\n` +
-        `Email: ${email}\n` +
-        `Phone: ${phone}\n` +
-        `Experience: ${experience}\n` +
-        `Availability: ${availability}\n` +
-        `Selected Resume File: ${resumeName}\n\n` +
-        `Additional Notes:\n${notes || 'N/A'}\n\n` +
-        `(Please ensure your resume file "${resumeName}" is attached before sending.)`
-    );
+      const res = await fetch('https://formsubmit.co/ajax/hr@vvkindustries.com', {
+        method: 'POST',
+        body: formData,
+      });
 
-    window.location.href = `mailto:hr@vvkindustries.com?subject=${subject}&body=${body}`;
+      if (!res.ok) throw new Error('Failed to send application');
+      setSubmitted(true);
+      setName('');
+      setEmail('');
+      setPhone('');
+      setNotes('');
+      setResumeFile(null);
+    } catch {
+      setError('Could not send application. Please try again.');
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -351,53 +356,23 @@ export const CareersPage: React.FC = () => {
 
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold uppercase tracking-wider shadow-md transition cursor-pointer"
+                  disabled={sending}
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 disabled:opacity-60 text-white text-xs font-semibold uppercase tracking-wider shadow-md transition cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
-                  <span>Send Application</span>
+                  <span>{sending ? 'Sending...' : 'Send Application'}</span>
                 </button>
 
                 {submitted && (
                   <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-                    Application prepared for hr@vvkindustries.com. Please attach your selected resume file in your email client and click Send.
+                    Application sent successfully!
                   </p>
+                )}
+                {error && (
+                  <p className="text-xs text-red-500 font-medium">{error}</p>
                 )}
               </form>
             </div>
-
-            {/* Application Receivers / Submitted Applications Log */}
-            {applications.length > 0 && (
-              <div className="p-5 rounded-2xl bg-gray-50 dark:bg-[#111111] border border-gray-200 dark:border-white/10 space-y-3">
-                <div className="flex items-center justify-between">
-                  <h4 className="text-sm font-bold flex items-center gap-2 text-gray-950 dark:text-white">
-                    <UserCheck className="w-4 h-4 text-emerald-500" />
-                    Application Receivers Data ({applications.length})
-                  </h4>
-                  <span className="text-[11px] font-mono text-gray-500 dark:text-zinc-400">
-                    hr@vvkindustries.com
-                  </span>
-                </div>
-                <div className="space-y-2">
-                  {applications.map((app) => (
-                    <div
-                      key={app.id}
-                      className="p-3 rounded-xl bg-white dark:bg-[#18181b] border border-gray-200 dark:border-white/10 text-xs space-y-1"
-                    >
-                      <div className="flex justify-between font-semibold text-gray-900 dark:text-white">
-                        <span>{app.name}</span>
-                        <span className="font-mono text-blue-600 dark:text-blue-400">{app.id}</span>
-                      </div>
-                      <div className="text-gray-600 dark:text-zinc-400 font-mono">
-                        {app.email} • {app.phone}
-                      </div>
-                      <div className="text-gray-500 dark:text-zinc-400">
-                        Exp: {app.experience} • Resume: {app.resumeName}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
         </div>
       </section>
