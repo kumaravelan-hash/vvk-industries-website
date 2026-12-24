@@ -45,7 +45,7 @@ export const COMPANY_INFO = {
   name: "VVK Industries Private Limited",
   shortName: "VVK Industries",
   groupName: "VVK Group",
-  logoUrl: "/images/Polished Silver Interlocking Monogram.png",
+  logoUrl: "/images/VVKlogo.png",
   website: "vvkindustries.com",
   websiteUrl: "https://vvkindustries.com/",
   legacy: "Since 1984",
@@ -144,7 +144,7 @@ export const CORE_DOMAINS = [
     domain: "Energy Solutions",
     description: "Manufactures and supplies high-performance lithium-ion and inverter batteries (including LiFePO4 packs and the Enzolt series).",
     tags: ["Lithium-Ion Battery", "LiFePO4 Packs", "Enzolt Series", "Inverter Batteries"],
-    image: "/images/04-splicing-windup-machine.png",
+    image: "/images/04-splicing-windup-machine.webp",
   },
   {
     domain: "Packaging & Processing",
@@ -229,7 +229,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
       "Control": "PLC + Digital Readout Panel",
       "Application": "Automotive Tyre Band Building",
     },
-    image: "/images/01-band-building-machine-view-1.png",
+    image: "/images/01-band-building-machine-view-1.webp",
   },
   {
     id: "bead-flipping-machine",
@@ -243,7 +243,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
       "Drive": "Dual Motor / Reel Assembly",
       "Application": "Tyre Bead Flipping & Wrapping",
     },
-    image: "/images/03-bead-flipping-machine.png",
+    image: "/images/03-bead-flipping-machine.webp",
   },
   {
     id: "splicing-windup-machine",
@@ -257,7 +257,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
       "Conveyor": "Integrated Belt Conveyor",
       "Application": "Tyre Ply Splicing & Windup",
     },
-    image: "/images/04-splicing-windup-machine.png",
+    image: "/images/04-splicing-windup-machine.webp",
   },
   {
     id: "tbm-let-off-with-conveyor",
@@ -285,7 +285,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
       "Integration": "TBM Line Compatible",
       "Application": "Tyre Carcass Body Ply",
     },
-    image: "/images/06-il-body-ply-unit.png",
+    image: "/images/06-il-body-ply-unit.webp",
   },
   {
     id: "inner-thread-cassettes",
@@ -299,7 +299,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
       "Guides": "Precision Linear Guide Blocks",
       "Application": "Inner Thread & Drum Assembly",
     },
-    image: "/images/08-thread-cassettes.png",
+    image: "/images/08-thread-cassettes.webp",
   },
   {
     id: "polymer-shredder",
@@ -313,7 +313,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
       "Safety": "Full Belt & Pulley Guard",
       "Application": "Polymer & Rubber Shredding",
     },
-    image: "/images/09-polymer-shredder.png",
+    image: "/images/09-polymer-shredder.webp",
   },
   {
     id: "all-types-of-conveyor",
@@ -327,7 +327,7 @@ export const PRODUCTS_CATALOG: ProductItem[] = [
       "Drive": "Geared Motor & Pulley",
       "Application": "Industrial Material Handling",
     },
-    image: "/images/10-roller-conveyors.png",
+    image: "/images/10-roller-conveyors.webp",
   },
 ];
 
@@ -345,7 +345,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Uptime Rating", value: "99.4%" },
     ],
     tags: ["Band Building", "Tyre Machinery", "Automation"],
-    image: "/images/01-band-building-machine-view-1.png",
+    image: "/images/01-band-building-machine-view-1.webp",
     highlights: [
       "Precision servo-driven ply feed and let-off",
       "Heavy-duty safety guarding and PLC control",
@@ -365,7 +365,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Reliability", value: "99.5%" },
     ],
     tags: ["Bead Flipping", "Tyre Building", "Custom SPM"],
-    image: "/images/03-bead-flipping-machine.png",
+    image: "/images/03-bead-flipping-machine.webp",
     highlights: [
       "3D CAD designed and prototyped in-house",
       "Digital PLC & HMI operator interface",
@@ -385,7 +385,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Build", value: "Heavy Duty" },
     ],
     tags: ["Splicing Windup", "Tyre Machinery", "HMI"],
-    image: "/images/04-splicing-windup-machine.png",
+    image: "/images/04-splicing-windup-machine.webp",
     highlights: [
       "Dual-drive synchronized windup rollers",
       "Integrated operator HMI touchscreen",
@@ -405,7 +405,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Design", value: "DFM / CAD" },
     ],
     tags: ["TBM Let-Off", "Conveyor", "Tyre Building"],
-    image: "/images/05-tbm-let-off-with-conveyor.png",
+    image: "/images/05-tbm-let-off-with-conveyor.webp",
     highlights: [
       "Seamless CAD-to-floor fabrication",
       "Integrated green-belt transfer conveyor",
@@ -425,7 +425,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Finish", value: "Industrial" },
     ],
     tags: ["IL Body Ply", "Material Handling", "Tyre"],
-    image: "/images/06-il-body-ply-unit.png",
+    image: "/images/06-il-body-ply-unit.webp",
     highlights: [
       "Precision-machined locking hubs",
       "Spring-assisted tensioning mechanism",
@@ -445,7 +445,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Durability", value: "10+ Years" },
     ],
     tags: ["Thread Cassettes", "Tyre Building", "Tooling"],
-    image: "/images/08-thread-cassettes.png",
+    image: "/images/08-thread-cassettes.webp",
     highlights: [
       "Reinforced structural steel frame",
       "Smooth-rolling precision bearing hubs",
@@ -465,7 +465,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Traceability", value: "100% MTR" },
     ],
     tags: ["Tyre Building Drum", "CNC Precision", "MRF"],
-    image: "/images/07-reel-assembly-unit.png",
+    image: "/images/07-reel-assembly-unit.webp",
     highlights: [
       "Segmented collapsible drum mechanism",
       "CNC precision-machined alloy steel",
@@ -485,7 +485,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Throughput", value: "Continuous" },
     ],
     tags: ["Polymer Shredder", "SPM", "Recycling"],
-    image: "/images/09-polymer-shredder.png",
+    image: "/images/09-polymer-shredder.webp",
     highlights: [
       "High-torque belt and gear drive system",
       "Hardened alloy cutting blades",
@@ -505,7 +505,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Custom", value: "100% Tailored" },
     ],
     tags: ["Conveyors", "Material Handling", "Automation"],
-    image: "/images/10-roller-conveyors.png",
+    image: "/images/10-roller-conveyors.webp",
     highlights: [
       "Precision-aligned steel rollers",
       "Ventilated motor enclosures",
@@ -525,7 +525,7 @@ export const PROJECTS_LIST: ProjectItem[] = [
       { label: "Integration", value: "Turn-key" },
     ],
     tags: ["Surge Conveyor", "Tyre Line", "Material Handling"],
-    image: "/images/11-surge-conveyor.png",
+    image: "/images/11-surge-conveyor.webp",
     highlights: [
       "Chevron guide rails for centered tracking",
       "Multi-zone accumulation capability",
@@ -548,7 +548,7 @@ export const COMPANY_ALBUM: AlbumItem[] = [
     title: "Heavy Industrial Infrastructure Facilities",
     category: "Infrastructure",
     description: "Equipped with overhead gantry cranes, pneumatic air ring mains, and dedicated fabrication bays for machine building.",
-    image: "/images/01-band-building-machine-view-1.png",
+    image: "/images/01-band-building-machine-view-1.webp",
     badge: "Infrastructure",
   },
   {
@@ -564,7 +564,7 @@ export const COMPANY_ALBUM: AlbumItem[] = [
     title: "Manufacturing Facilities & CNC Bays",
     category: "Manufacturing",
     description: "Multi-axis vertical machining centres (VMC), horizontal boring, precision turning, and surface grinding machinery.",
-    image: "/images/05-tbm-let-off-with-conveyor.png",
+    image: "/images/05-tbm-let-off-with-conveyor.webp",
     badge: "Manufacturing",
   },
   {
@@ -580,7 +580,7 @@ export const COMPANY_ALBUM: AlbumItem[] = [
     title: "Automotive Tyre Machine Calibration Chamber",
     category: "Images",
     description: "Detailed calibration and run-out inspection testing for tyre building drums and safety chucks prior to dispatch.",
-    image: "/images/03-bead-flipping-machine.png",
+    image: "/images/03-bead-flipping-machine.webp",
     badge: "Testing & QA",
   },
   {
@@ -588,7 +588,7 @@ export const COMPANY_ALBUM: AlbumItem[] = [
     title: "Lithium Ion Battery Pack Assembly Bench",
     category: "Images",
     description: "Cleanroom battery module assembly station with computerized spot resistance soldering and BMS testers for Enzolt and LiFePO4 series.",
-    image: "/images/04-splicing-windup-machine.png",
+    image: "/images/04-splicing-windup-machine.webp",
     badge: "Battery Lab",
   },
   {
