@@ -39,9 +39,13 @@ export const CareersPage: React.FC = () => {
     setError('');
     setSubmitted(false);
 
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 12000);
+
     try {
       const formData = new FormData();
       formData.append('_subject', `Job Application: VMC Programmer cum Operator - ${name}`);
+      formData.append('_captcha', 'false');
       formData.append('Position', 'VMC Programmer cum Operator');
       formData.append('Name', name);
       formData.append('Email', email);
@@ -56,6 +60,7 @@ export const CareersPage: React.FC = () => {
       const res = await fetch('https://formsubmit.co/ajax/hr@vvkindustries.com', {
         method: 'POST',
         body: formData,
+        signal: controller.signal,
       });
 
       if (!res.ok) throw new Error('Failed to send application');
@@ -66,8 +71,9 @@ export const CareersPage: React.FC = () => {
       setNotes('');
       setResumeFile(null);
     } catch {
-      setError('Could not send application. Please try again.');
+      setError('Could not send application right now. Please try again or email hr@vvkindustries.com.');
     } finally {
+      clearTimeout(timeoutId);
       setSending(false);
     }
   };
