@@ -104,8 +104,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             
             {/* Card 1: Quality First */}
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/60 dark:shadow-none flex flex-col items-center text-center space-y-5 hover:-translate-y-1 transition duration-300">
-              <div className="w-10 h-10 rounded-full bg-[#0a1226] text-white flex items-center justify-center font-bold text-sm shadow-md">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/60 dark:shadow-none flex flex-col items-center text-center space-y-5 hover:-translate-y-1 transition duration-300">
+              <div className="w-10 h-10 rounded-full bg-[#141414] text-white flex items-center justify-center font-bold text-sm shadow-md">
                 1
               </div>
               <h3 className="text-xl font-bold text-gray-950 dark:text-white">
@@ -117,8 +117,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
             </div>
 
             {/* Card 2: Drive Innovation */}
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/60 dark:shadow-none flex flex-col items-center text-center space-y-5 hover:-translate-y-1 transition duration-300">
-              <div className="w-10 h-10 rounded-full bg-[#0a1226] text-white flex items-center justify-center font-bold text-sm shadow-md">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/60 dark:shadow-none flex flex-col items-center text-center space-y-5 hover:-translate-y-1 transition duration-300">
+              <div className="w-10 h-10 rounded-full bg-[#141414] text-white flex items-center justify-center font-bold text-sm shadow-md">
                 2
               </div>
               <h3 className="text-xl font-bold text-gray-950 dark:text-white">
@@ -130,8 +130,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
             </div>
 
             {/* Card 3: Customer Success */}
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/60 dark:shadow-none flex flex-col items-center text-center space-y-5 hover:-translate-y-1 transition duration-300">
-              <div className="w-10 h-10 rounded-full bg-[#0a1226] text-white flex items-center justify-center font-bold text-sm shadow-md">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-xl shadow-gray-200/60 dark:shadow-none flex flex-col items-center text-center space-y-5 hover:-translate-y-1 transition duration-300">
+              <div className="w-10 h-10 rounded-full bg-[#141414] text-white flex items-center justify-center font-bold text-sm shadow-md">
                 3
               </div>
               <h3 className="text-xl font-bold text-gray-950 dark:text-white">
@@ -168,7 +168,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               <div className="pt-2">
                 <button
                   onClick={() => setTab('contact')}
-                  className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider text-white bg-[#0e172e] hover:bg-[#162347] shadow-lg transition-all duration-200"
+                  className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider text-white bg-[#18181b] hover:bg-[#27272a] shadow-lg transition-all duration-200"
                 >
                   <span>Contact Us</span>
                   <span className="text-blue-400 group-hover:translate-x-1 transition-transform">→</span>
@@ -210,7 +210,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
                 </button>
                 <button
                   onClick={handleNext}
-                  className="w-8 h-8 rounded-full bg-[#0a1226] hover:bg-[#162347] text-white flex items-center justify-center transition"
+                  className="w-8 h-8 rounded-full bg-[#141414] hover:bg-[#27272a] text-white flex items-center justify-center transition"
                   aria-label="Next capability"
                 >
                   <ChevronRight className="w-4 h-4" />
@@ -253,7 +253,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
                 
                 {/* Item 1 */}
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#0a1226] text-white flex items-center justify-center shrink-0 shadow-md">
+                  <div className="w-12 h-12 rounded-full bg-[#141414] text-white flex items-center justify-center shrink-0 shadow-md">
                     <Target className="w-5 h-5 text-blue-400" />
                   </div>
                   <div>
@@ -268,7 +268,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
 
                 {/* Item 2 */}
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#0a1226] text-white flex items-center justify-center shrink-0 shadow-md">
+                  <div className="w-12 h-12 rounded-full bg-[#141414] text-white flex items-center justify-center shrink-0 shadow-md">
                     <ShieldCheck className="w-5 h-5 text-blue-400" />
                   </div>
                   <div>
@@ -283,7 +283,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
 
                 {/* Item 3 */}
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#0a1226] text-white flex items-center justify-center shrink-0 shadow-md">
+                  <div className="w-12 h-12 rounded-full bg-[#141414] text-white flex items-center justify-center shrink-0 shadow-md">
                     <Cpu className="w-5 h-5 text-blue-400" />
                   </div>
                   <div>
@@ -298,7 +298,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
 
                 {/* Item 4 */}
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-full bg-[#0a1226] text-white flex items-center justify-center shrink-0 shadow-md">
+                  <div className="w-12 h-12 rounded-full bg-[#141414] text-white flex items-center justify-center shrink-0 shadow-md">
                     <Users className="w-5 h-5 text-blue-400" />
                   </div>
                   <div>
@@ -316,7 +316,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               <div className="pt-2">
                 <button
                   onClick={() => setTab('contact')}
-                  className="group inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-white bg-[#0e172e] hover:bg-[#162347] shadow-md transition-all duration-200"
+                  className="group inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider text-white bg-[#18181b] hover:bg-[#27272a] shadow-md transition-all duration-200"
                 >
                   <span>Contact Us</span>
                   <span className="text-blue-400 group-hover:translate-x-1 transition-transform">→</span>
@@ -337,7 +337,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
           
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-6">
             
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
               <div className="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white font-mono">
                 40+
               </div>
@@ -346,7 +346,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               </div>
             </div>
 
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
               <div className="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white font-mono">
                 500+
               </div>
@@ -355,7 +355,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               </div>
             </div>
 
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
               <div className="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white font-mono">
                 250+
               </div>
@@ -364,7 +364,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               </div>
             </div>
 
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
               <div className="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white font-mono">
                 30+
               </div>
@@ -373,7 +373,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               </div>
             </div>
 
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
               <div className="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white font-mono">
                 20+
               </div>
@@ -382,7 +382,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               </div>
             </div>
 
-            <div className="bg-white dark:bg-[#121b30] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
+            <div className="bg-white dark:bg-[#111111] rounded-2xl p-8 border border-gray-100 dark:border-white/10 shadow-md text-center space-y-2 hover:shadow-lg transition">
               <div className="text-3xl sm:text-5xl font-black text-gray-950 dark:text-white font-mono">
                 99%
               </div>
@@ -425,7 +425,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
               </a>
               <button
                 onClick={() => onOpenQuoteModal()}
-                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#0e172e] hover:bg-[#162347] text-xs font-bold uppercase tracking-wider text-white transition shadow-md"
+                className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#18181b] hover:bg-[#27272a] text-xs font-bold uppercase tracking-wider text-white transition shadow-md"
               >
                 <span>Contact Supplier</span>
                 <ArrowUpRight className="w-4 h-4 text-blue-400" />
@@ -436,7 +436,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             
             {/* Box 1: Company Overview */}
-            <div className="bg-gray-50 dark:bg-[#121b30] p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-sm space-y-3">
+            <div className="bg-gray-50 dark:bg-[#111111] p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-sm space-y-3">
               <div className="flex items-center gap-2 text-blue-700 dark:text-blue-400 text-sm font-semibold">
                 <Building2 className="w-4 h-4" />
                 <span>Company Overview</span>
@@ -469,7 +469,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
             </div>
 
             {/* Box 2: Key Leadership & Address */}
-            <div className="bg-gray-50 dark:bg-[#121b30] p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-sm space-y-3">
+            <div className="bg-gray-50 dark:bg-[#111111] p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-sm space-y-3">
               <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 text-sm font-semibold">
                 <Users className="w-4 h-4" />
                 <span>Key Leadership</span>
@@ -489,7 +489,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setTab, onOpenQuoteModal }
             </div>
 
             {/* Box 3: Products & Services & Major Clientele */}
-            <div className="bg-gray-50 dark:bg-[#121b30] p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-sm space-y-3">
+            <div className="bg-gray-50 dark:bg-[#111111] p-6 rounded-2xl border border-gray-200 dark:border-white/10 shadow-sm space-y-3">
               <div className="flex items-center gap-2 text-amber-700 dark:text-amber-400 text-sm font-semibold">
                 <Award className="w-4 h-4" />
                 <span>Products & Major Clientele</span>
