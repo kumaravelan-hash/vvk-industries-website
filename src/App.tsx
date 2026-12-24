@@ -76,7 +76,7 @@ function AppContent() {
       contact: {
         title: 'Contact & Request a Quote | VVK Industries Private Limited',
         description:
-          'Contact VVK Industries Private Limited in Manali / Madhavaram Milk Colony, Chennai. Call +91-9884041145 or email info@vvkindustries.com.',
+          'Contact VVK Industries Private Limited in Manali / Madhavaram Milk Colony, Chennai. Call +91-9884041145 or email vvkindustries@gmail.com.',
       },
     };
     const meta = seoMap[currentTab] || seoMap.home;

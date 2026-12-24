@@ -61,7 +61,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
         <div
           className={`rounded-3xl overflow-hidden border shadow-xl transition-all duration-200 ${
             isDark
-              ? 'bg-[#0e1628] border-white/10 text-white'
+              ? 'bg-[#111111] border-white/10 text-white'
               : 'bg-white border-gray-200 text-gray-900 shadow-slate-200/60'
           }`}
         >
@@ -70,7 +70,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
             {/* Left Metallic Abstract Graphic Card */}
             <div className="lg:col-span-5 relative min-h-[350px] lg:min-h-full overflow-hidden flex flex-col justify-between p-8 sm:p-10">
               <img
-                src="/images/contact-abstract.jpg"
+                src="/images/vvkcontact.webp"
                 alt="VVK Precision Engineering Curves"
                 className="absolute inset-0 w-full h-full object-cover object-center filter contrast-125"
               />
@@ -101,7 +101,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
             </div>
 
             {/* Right Form Card */}
-            <div className={`lg:col-span-7 p-8 sm:p-12 space-y-6 ${isDark ? 'bg-[#0e1628]' : 'bg-white'}`}>
+            <div className={`lg:col-span-7 p-8 sm:p-12 space-y-6 ${isDark ? 'bg-[#111111]' : 'bg-white'}`}>
               <div>
                 <span className={`text-xs font-mono uppercase tracking-widest font-bold ${isDark ? 'text-blue-400' : 'text-blue-600'}`}>
                   Get in Touch With Us
@@ -152,7 +152,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
                       placeholder="Your Full Name"
                       className={`w-full px-4 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2 focus:ring-blue-500 transition placeholder-gray-400 ${
                         isDark
-                          ? 'bg-[#151f38] text-white border-white/15'
+                          ? 'bg-[#141414] text-white border-white/15'
                           : 'bg-slate-50 text-gray-900 border-gray-300 focus:bg-white'
                       }`}
                     />
@@ -172,7 +172,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
                         placeholder="youremail@company.com"
                         className={`w-full px-4 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2 focus:ring-blue-500 transition placeholder-gray-400 ${
                           isDark
-                            ? 'bg-[#151f38] text-white border-white/15'
+                            ? 'bg-[#141414] text-white border-white/15'
                             : 'bg-slate-50 text-gray-900 border-gray-300 focus:bg-white'
                         }`}
                       />
@@ -189,7 +189,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
                         placeholder="+91-8047547168"
                         className={`w-full px-4 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2 focus:ring-blue-500 transition placeholder-gray-400 ${
                           isDark
-                            ? 'bg-[#151f38] text-white border-white/15'
+                            ? 'bg-[#141414] text-white border-white/15'
                             : 'bg-slate-50 text-gray-900 border-gray-300 focus:bg-white'
                         }`}
                       />
@@ -208,7 +208,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
                       placeholder="e.g. Special Purpose Machine (SPM) / Tyre Machinery Quote"
                       className={`w-full px-4 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2 focus:ring-blue-500 transition placeholder-gray-400 ${
                         isDark
-                          ? 'bg-[#151f38] text-white border-white/15'
+                          ? 'bg-[#141414] text-white border-white/15'
                           : 'bg-slate-50 text-gray-900 border-gray-300 focus:bg-white'
                       }`}
                     />
@@ -227,7 +227,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
                       placeholder="Please specify machinery specifications, order volume, or technical requirements..."
                       className={`w-full px-4 py-2.5 rounded-lg text-sm border focus:outline-none focus:ring-2 focus:ring-blue-500 transition placeholder-gray-400 ${
                         isDark
-                          ? 'bg-[#151f38] text-white border-white/15'
+                          ? 'bg-[#141414] text-white border-white/15'
                           : 'bg-slate-50 text-gray-900 border-gray-300 focus:bg-white'
                       }`}
                     ></textarea>
@@ -254,7 +254,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
                       className={`w-full py-3 rounded-lg font-bold text-xs uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition duration-200 active:scale-[0.99] cursor-pointer ${
                         isDark
                           ? 'bg-blue-600 hover:bg-blue-500 text-white shadow-blue-900/30'
-                          : 'bg-[#0e172e] hover:bg-[#1a2850] text-white shadow-md'
+                          : 'bg-[#18181b] hover:bg-[#27272a] text-white shadow-md'
                       }`}
                     >
                       <Send className="w-4 h-4" />
@@ -300,7 +300,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
               href={`tel:${COMPANY_INFO.phone}`}
               className={`p-5 rounded-2xl border flex flex-col items-center justify-center text-center space-y-2 transition-all duration-200 group ${
                 isDark
-                  ? 'bg-[#0f172e] border-white/10 hover:border-blue-500/50 text-white shadow-lg'
+                  ? 'bg-[#111111] border-white/10 hover:border-blue-500/50 text-white shadow-lg'
                   : 'bg-white border-gray-200 hover:border-blue-500 text-gray-900 shadow-sm hover:shadow-md'
               }`}
             >
@@ -322,7 +322,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
               href={`sms:${COMPANY_INFO.phone}?body=Hello%20VVK%20Industries,%20I%20am%20inquiring%20about%20your%20products.`}
               className={`p-5 rounded-2xl border flex flex-col items-center justify-center text-center space-y-2 transition-all duration-200 group ${
                 isDark
-                  ? 'bg-[#0f172e] border-white/10 hover:border-blue-500/50 text-white shadow-lg'
+                  ? 'bg-[#111111] border-white/10 hover:border-blue-500/50 text-white shadow-lg'
                   : 'bg-white border-gray-200 hover:border-blue-500 text-gray-900 shadow-sm hover:shadow-md'
               }`}
             >
@@ -346,7 +346,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
               rel="noopener noreferrer"
               className={`p-5 rounded-2xl border flex flex-col items-center justify-center text-center space-y-2 transition-all duration-200 group ${
                 isDark
-                  ? 'bg-[#0f172e] border-white/10 hover:border-blue-500/50 text-white shadow-lg'
+                  ? 'bg-[#111111] border-white/10 hover:border-blue-500/50 text-white shadow-lg'
                   : 'bg-white border-gray-200 hover:border-blue-500 text-gray-900 shadow-sm hover:shadow-md'
               }`}
             >
@@ -367,7 +367,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
             <div
               className={`p-5 rounded-2xl border flex flex-col items-center justify-center text-center space-y-2 transition-all duration-200 ${
                 isDark
-                  ? 'bg-[#0f172e] border-white/10 text-white shadow-lg'
+                  ? 'bg-[#111111] border-white/10 text-white shadow-lg'
                   : 'bg-white border-gray-200 text-gray-900 shadow-sm'
               }`}
             >
@@ -409,7 +409,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
             <div
               className={`lg:col-span-5 p-8 rounded-2xl border space-y-6 transition-all duration-200 ${
                 isDark
-                  ? 'bg-[#0e1628] border-white/10 text-white shadow-xl'
+                  ? 'bg-[#111111] border-white/10 text-white shadow-xl'
                   : 'bg-white border-gray-200 text-gray-900 shadow-lg shadow-slate-200/50'
               }`}
             >
@@ -484,8 +484,8 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
                   rel="noopener noreferrer"
                   className={`w-full py-2.5 rounded-lg text-xs font-semibold flex items-center justify-center gap-2 transition duration-200 shadow-sm cursor-pointer ${
                     isDark
-                      ? 'bg-[#151f38] hover:bg-blue-600 text-white border border-white/15'
-                      : 'bg-[#0e172e] hover:bg-[#1a2850] text-white shadow-md'
+                      ? 'bg-[#141414] hover:bg-blue-600 text-white border border-white/15'
+                      : 'bg-[#18181b] hover:bg-[#27272a] text-white shadow-md'
                   }`}
                 >
                   <MapPin className="w-3.5 h-3.5 text-red-500" />
@@ -499,7 +499,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onOpenQuoteModal: _onO
             <div
               className={`lg:col-span-7 p-3 rounded-2xl border overflow-hidden transition-all duration-200 ${
                 isDark
-                  ? 'bg-[#0e1628] border-white/10 shadow-xl'
+                  ? 'bg-[#111111] border-white/10 shadow-xl'
                   : 'bg-white border-gray-200 shadow-lg shadow-slate-200/50'
               }`}
             >

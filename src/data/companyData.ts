@@ -45,7 +45,7 @@ export const COMPANY_INFO = {
   name: "VVK Industries Private Limited",
   shortName: "VVK Industries",
   groupName: "VVK Group",
-  logoUrl: "/images/VVKlogo.png",
+  logoUrl: "/images/VVKlogo.webp",
   website: "vvkindustries.com",
   websiteUrl: "https://vvkindustries.com/",
   legacy: "Since 1984",
@@ -60,8 +60,8 @@ export const COMPANY_INFO = {
   banker: "State Bank of India (SBI)",
   phone: "+91-9884041145",
   phoneDisplay: "+91-9884041145 / +91-9884141145",
-  email: "info@vvkindustries.com",
-  secondaryEmail: "vvkindustries@gmail.com",
+  email: "vvkindustries@gmail.com",
+  secondaryEmail: "vvkindusequip@gmail.com",
   
   // Key Leadership
   leadership: [
