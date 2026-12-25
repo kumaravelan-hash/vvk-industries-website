@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import {
   Briefcase,
   MapPin,
@@ -31,6 +31,7 @@ export const CareersPage: React.FC = () => {
   const [resumeFile, setResumeFile] = useState<File | null>(null);
   const [showSuccessModal, setShowSuccessModal] = useState(false);
   const [sending, setSending] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
 
   const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -63,12 +64,14 @@ export const CareersPage: React.FC = () => {
       }
     } catch {
       // Fallback for static hosting: submit via hidden iframe to FormSubmit
-      const formEl = e.currentTarget as HTMLFormElement;
-      formEl.action = 'https://formsubmit.co/hr@vvkindustries.com';
-      formEl.method = 'POST';
-      formEl.enctype = 'multipart/form-data';
-      formEl.target = 'careers_submit_frame';
-      HTMLFormElement.prototype.submit.call(formEl);
+      const formEl = formRef.current;
+      if (formEl) {
+        formEl.action = 'https://formsubmit.co/hr@vvkindustries.com';
+        formEl.method = 'POST';
+        formEl.enctype = 'multipart/form-data';
+        formEl.target = 'careers_submit_frame';
+        HTMLFormElement.prototype.submit.call(formEl);
+      }
     } finally {
       clearTimeout(timeoutId);
       setSending(false);
@@ -258,6 +261,7 @@ export const CareersPage: React.FC = () => {
 
               <iframe name="careers_submit_frame" className="hidden" title="Application Submission" />
               <form
+                ref={formRef}
                 onSubmit={handleFormSubmit}
                 className="space-y-4"
               >
