@@ -35,6 +35,9 @@ export const CareersPage: React.FC = () => {
   const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setSending(true);
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 6000);
+
     try {
       const formData = new FormData();
       formData.append('Position', 'VMC Programmer cum Operator');
@@ -49,10 +52,25 @@ export const CareersPage: React.FC = () => {
       }
 
       const endpoint = import.meta.env.VITE_CAREERS_API_URL || '/api/careers';
-      await fetch(endpoint, { method: 'POST', body: formData });
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        body: formData,
+        signal: controller.signal,
+      });
+
+      if (!res.ok) {
+        throw new Error('API unavailable');
+      }
     } catch {
-      // Best-effort: still show confirmation
+      // Fallback for static hosting: submit via hidden iframe to FormSubmit
+      const formEl = e.currentTarget as HTMLFormElement;
+      formEl.action = 'https://formsubmit.co/hr@vvkindustries.com';
+      formEl.method = 'POST';
+      formEl.enctype = 'multipart/form-data';
+      formEl.target = 'careers_submit_frame';
+      HTMLFormElement.prototype.submit.call(formEl);
     } finally {
+      clearTimeout(timeoutId);
       setSending(false);
       setShowSuccessModal(true);
       setName('');
@@ -238,10 +256,14 @@ export const CareersPage: React.FC = () => {
                 </h3>
               </div>
 
+              <iframe name="careers_submit_frame" className="hidden" title="Application Submission" />
               <form
                 onSubmit={handleFormSubmit}
                 className="space-y-4"
               >
+                <input type="hidden" name="_subject" value="Job Application: VMC Programmer cum Operator" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="Position" value="VMC Programmer cum Operator" />
                 <div>
                   <label className="block text-xs font-semibold mb-1 text-gray-700 dark:text-zinc-300">
                     Full Name *
