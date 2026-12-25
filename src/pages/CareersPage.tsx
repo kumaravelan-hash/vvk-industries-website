@@ -30,16 +30,37 @@ export const CareersPage: React.FC = () => {
   const [notes, setNotes] = useState('');
   const [resumeFile, setResumeFile] = useState<File | null>(null);
   const [showSuccessModal, setShowSuccessModal] = useState(false);
+  const [sending, setSending] = useState(false);
 
-  const handleFormSubmit = () => {
-    setTimeout(() => {
+  const handleFormSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSending(true);
+    try {
+      const formData = new FormData();
+      formData.append('Position', 'VMC Programmer cum Operator');
+      formData.append('Name', name);
+      formData.append('Email', email);
+      formData.append('Phone', phone);
+      formData.append('Experience', experience);
+      formData.append('Availability', availability);
+      formData.append('Notes', notes || 'N/A');
+      if (resumeFile) {
+        formData.append('attachment', resumeFile);
+      }
+
+      const endpoint = import.meta.env.VITE_CAREERS_API_URL || '/api/careers';
+      await fetch(endpoint, { method: 'POST', body: formData });
+    } catch {
+      // Best-effort: still show confirmation
+    } finally {
+      setSending(false);
       setShowSuccessModal(true);
       setName('');
       setEmail('');
       setPhone('');
       setNotes('');
       setResumeFile(null);
-    }, 300);
+    }
   };
 
   return (
@@ -217,19 +238,10 @@ export const CareersPage: React.FC = () => {
                 </h3>
               </div>
 
-              <iframe name="careers_submit_frame" className="hidden" title="Application Submission" />
               <form
-                action="https://formsubmit.co/hr@vvkindustries.com"
-                method="POST"
-                encType="multipart/form-data"
-                target="careers_submit_frame"
                 onSubmit={handleFormSubmit}
                 className="space-y-4"
               >
-                <input type="hidden" name="_subject" value="Job Application: VMC Programmer cum Operator" />
-                <input type="hidden" name="_captcha" value="false" />
-                <input type="hidden" name="_next" value="https://vvkindustries.com/#careers" />
-                <input type="hidden" name="Position" value="VMC Programmer cum Operator" />
                 <div>
                   <label className="block text-xs font-semibold mb-1 text-gray-700 dark:text-zinc-300">
                     Full Name *
@@ -345,10 +357,11 @@ export const CareersPage: React.FC = () => {
 
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold uppercase tracking-wider shadow-md transition cursor-pointer"
+                  disabled={sending}
+                  className="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-500 disabled:opacity-60 text-white text-xs font-semibold uppercase tracking-wider shadow-md transition cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
-                  <span>Send Application</span>
+                  <span>{sending ? 'Sending...' : 'Send Application'}</span>
                 </button>
               </form>
             </div>
